@@ -45,18 +45,27 @@ class MolabClient:
         return {"Authorization": f"Bearer {self.token}"}
 
     def _discover_session(self):
-        response = self.session.get(
-            f"{self.base_url}/api/sessions",
-            headers=self._auth_headers(),
-            timeout=30,
-        )
-        response.raise_for_status()
-        sessions = response.json()
-        for routing_id, info in sessions.items():
-            if info.get("notebook_id") == self.notebook_id:
-                self.stable_session_id = info["session_id"]
-                return routing_id
-        raise RuntimeError(f"Notebook {self.notebook_id} not found")
+        last_error = None
+        for attempt in range(720):
+            try:
+                response = self.session.get(
+                    f"{self.base_url}/api/sessions",
+                    headers=self._auth_headers(),
+                    timeout=30,
+                )
+                response.raise_for_status()
+                sessions = response.json()
+                for routing_id, info in sessions.items():
+                    if info.get("notebook_id") == self.notebook_id:
+                        self.stable_session_id = info["session_id"]
+                        return routing_id
+                raise RuntimeError(f"Notebook {self.notebook_id} not found")
+            except RuntimeError:
+                raise
+            except Exception as error:
+                last_error = error
+                time.sleep(min(30, 2**attempt))
+        raise RuntimeError(f"session discovery failed after retries: {last_error}")
 
     def execute(self, code, timeout=120):
         headers = {
@@ -133,8 +142,9 @@ def build_snapshot_archive(root):
     return buffer.getvalue()
 
 
-def build_start_code(run_key, archive_b64):
+def build_start_code(run_key, archive_b64, hf_token=None):
     root = f"/marimo/work/orx_runs/{run_key}"
+    token_line = f"os.environ[\"HF_TOKEN\"] = {hf_token!r}\n" if hf_token else ""
     return f"""
 import base64
 import os
@@ -143,7 +153,7 @@ import subprocess
 import sys
 import tarfile
 
-root = {root!r}
+{token_line}root = {root!r}
 os.makedirs(root, exist_ok=True)
 archive_path = os.path.join(root, "snapshot.tar.gz")
 with open(archive_path, "wb") as handle:
@@ -246,7 +256,7 @@ def parse_fetch_marker(stdout):
     return base64.b64decode(lines[-1][len(marker):])
 
 
-def execute_with_retries(client, code, timeout=120, attempts=8):
+def execute_with_retries(client, code, timeout=120, attempts=720):
     last_error = None
     for attempt in range(attempts):
         try:
@@ -300,8 +310,9 @@ def main():
     client = MolabClient(base_url, token, notebook_id)
     archive = build_snapshot_archive(root)
     archive_b64 = base64.b64encode(archive).decode()
+    hf_token = os.environ.get("HF_TOKEN") or os.environ.get("HUGGING_FACE_HUB_TOKEN")
     stdout, stderr, success = client.execute(
-        build_start_code(run_key, archive_b64), timeout=180
+        build_start_code(run_key, archive_b64, hf_token), timeout=180
     )
     if not success:
         sys.stderr.write(stdout)

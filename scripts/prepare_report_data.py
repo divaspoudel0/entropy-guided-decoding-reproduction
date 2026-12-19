@@ -16,6 +16,12 @@ EXPERIMENTS = [
     ("qwen_csqa", "5efa3a7d-8a75-4129-890c-01411b45d954", "csqa"),
     ("mistral_gsm8k", "7de41214-a777-4d01-8ceb-486d4129274e", "gsm8k"),
     ("mistral_csqa", "f37ad58c-0bd4-4f1c-9ec5-ee977dcb0543", "csqa"),
+    ("qwen_gsm8k_base", "6288ee08-8f9a-4e29-93ab-8d87c053c83e", "gsm8k"),
+    ("qwen_csqa_base", "fc202842-8806-4546-845c-02247e15987f", "csqa"),
+    ("mistral_gsm8k_base", "2c61a84e-c951-4cfb-b893-e80b498886f3", "gsm8k"),
+    ("mistral_csqa_base", "e8945888-630d-4efe-90bc-ac2322201d75", "csqa"),
+    ("llama_gsm8k", "0bef56b6-1055-488a-80e5-15708c5fc3d3", "gsm8k"),
+    ("llama_csqa", "c0197bcb-9dec-4ddd-90fd-97f93bd60313", "csqa"),
 ]
 
 

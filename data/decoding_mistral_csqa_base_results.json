@@ -1,0 +1,285 @@
+{
+  "task": "decoding",
+  "model_id": "mistralai/Mistral-7B-v0.3",
+  "model_substitution": "exact paper checkpoint Mistral-7B-v0.3 (base); no substitution",
+  "dataset": "csqa",
+  "split": "validation",
+  "sample_size": 200,
+  "seed": 20261219,
+  "decoding": {
+    "max_new_tokens": 512,
+    "batch_size": 8,
+    "temperature": 1.0,
+    "top_k": 50,
+    "top_p": 0.9,
+    "min_p": 0.1,
+    "top_h_alpha": 0.4,
+    "candidate_set": "top-50 raw logits for entropy-guided strategies",
+    "horizon_convention": "k generated tokens after the candidate token"
+  },
+  "hmm": {
+    "num_states": 32,
+    "em_iterations": 24,
+    "vocab_size": 32768,
+    "pad_token_id": 2,
+    "em_history": [
+      {
+        "iteration": 1,
+        "total_log_likelihood": -360229.783203125,
+        "mean_log_likelihood_per_token": -6.15524884155432
+      },
+      {
+        "iteration": 2,
+        "total_log_likelihood": -334263.259765625,
+        "mean_log_likelihood_per_token": -5.711558672777407
+      },
+      {
+        "iteration": 3,
+        "total_log_likelihood": -316745.994140625,
+        "mean_log_likelihood_per_token": -5.4122410317241645
+      },
+      {
+        "iteration": 4,
+        "total_log_likelihood": -295867.896484375,
+        "mean_log_likelihood_per_token": -5.05549683009321
+      },
+      {
+        "iteration": 5,
+        "total_log_likelihood": -290528.2958984375,
+        "mean_log_likelihood_per_token": -4.964259037291325
+      },
+      {
+        "iteration": 6,
+        "total_log_likelihood": -287683.267578125,
+        "mean_log_likelihood_per_token": -4.9156460183535815
+      },
+      {
+        "iteration": 7,
+        "total_log_likelihood": -284144.3212890625,
+        "mean_log_likelihood_per_token": -4.855176018198731
+      },
+      {
+        "iteration": 8,
+        "total_log_likelihood": -281733.4541015625,
+        "mean_log_likelihood_per_token": -4.813981513593782
+      },
+      {
+        "iteration": 9,
+        "total_log_likelihood": -280918.01953125,
+        "mean_log_likelihood_per_token": -4.800048177350318
+      },
+      {
+        "iteration": 10,
+        "total_log_likelihood": -280260.7041015625,
+        "mean_log_likelihood_per_token": -4.788816623975848
+      },
+      {
+        "iteration": 11,
+        "total_log_likelihood": -279600.2275390625,
+        "mean_log_likelihood_per_token": -4.777531056302756
+      },
+      {
+        "iteration": 12,
+        "total_log_likelihood": -279053.9677734375,
+        "mean_log_likelihood_per_token": -4.768197111841936
+      },
+      {
+        "iteration": 13,
+        "total_log_likelihood": -278714.439453125,
+        "mean_log_likelihood_per_token": -4.762395589042529
+      },
+      {
+        "iteration": 14,
+        "total_log_likelihood": -278437.6943359375,
+        "mean_log_likelihood_per_token": -4.757666843276904
+      },
+      {
+        "iteration": 15,
+        "total_log_likelihood": -278208.4921875,
+        "mean_log_likelihood_per_token": -4.753750464553004
+      },
+      {
+        "iteration": 16,
+        "total_log_likelihood": -277931.427734375,
+        "mean_log_likelihood_per_token": -4.749016262291966
+      },
+      {
+        "iteration": 17,
+        "total_log_likelihood": -277678.6826171875,
+        "mean_log_likelihood_per_token": -4.744697604695296
+      },
+      {
+        "iteration": 18,
+        "total_log_likelihood": -277425.6435546875,
+        "mean_log_likelihood_per_token": -4.740373924453002
+      },
+      {
+        "iteration": 19,
+        "total_log_likelihood": -277233.21875,
+        "mean_log_likelihood_per_token": -4.737085960460666
+      },
+      {
+        "iteration": 20,
+        "total_log_likelihood": -277058.2744140625,
+        "mean_log_likelihood_per_token": -4.73409668536092
+      },
+      {
+        "iteration": 21,
+        "total_log_likelihood": -276927.2646484375,
+        "mean_log_likelihood_per_token": -4.731858120573397
+      },
+      {
+        "iteration": 22,
+        "total_log_likelihood": -276813.08203125,
+        "mean_log_likelihood_per_token": -4.729907081389686
+      },
+      {
+        "iteration": 23,
+        "total_log_likelihood": -276692.916015625,
+        "mean_log_likelihood_per_token": -4.727853803834751
+      },
+      {
+        "iteration": 24,
+        "total_log_likelihood": -276596.890625,
+        "mean_log_likelihood_per_token": -4.726213017309139
+      }
+    ]
+  },
+  "corpus": {
+    "num_prompts": 256,
+    "num_sequences": 256,
+    "total_tokens": 58524,
+    "generated_tokens": 34650,
+    "mean_sequence_length": 228.609375
+  },
+  "strategies": {
+    "none": {
+      "accuracy": 29.0,
+      "correct": 58,
+      "total": 200,
+      "mix_ratio": null,
+      "k": null,
+      "sum_tokens": 48715,
+      "mean_tokens": 243.575,
+      "seconds": 764.2587099209995,
+      "paper_accuracy": 70.1
+    },
+    "greedy": {
+      "accuracy": 57.5,
+      "correct": 115,
+      "total": 200,
+      "mix_ratio": null,
+      "k": null,
+      "sum_tokens": 89402,
+      "mean_tokens": 447.01,
+      "seconds": 728.431189734998,
+      "paper_accuracy": null
+    },
+    "top_k": {
+      "accuracy": 28.5,
+      "correct": 57,
+      "total": 200,
+      "mix_ratio": null,
+      "k": null,
+      "sum_tokens": 48088,
+      "mean_tokens": 240.44,
+      "seconds": 717.1329194099962,
+      "paper_accuracy": 71.1
+    },
+    "top_p": {
+      "accuracy": 22.5,
+      "correct": 45,
+      "total": 200,
+      "mix_ratio": null,
+      "k": null,
+      "sum_tokens": 51561,
+      "mean_tokens": 257.805,
+      "seconds": 906.2201165750012,
+      "paper_accuracy": 70.1
+    },
+    "min_p": {
+      "accuracy": 33.0,
+      "correct": 66,
+      "total": 200,
+      "mix_ratio": null,
+      "k": null,
+      "sum_tokens": 52739,
+      "mean_tokens": 263.695,
+      "seconds": 1100.6948894029993,
+      "paper_accuracy": 70.4
+    },
+    "p_less": {
+      "accuracy": 53.0,
+      "correct": 106,
+      "total": 200,
+      "mix_ratio": null,
+      "k": null,
+      "sum_tokens": 81134,
+      "mean_tokens": 405.67,
+      "seconds": 938.4640387949985,
+      "paper_accuracy": 70.4
+    },
+    "top_h": {
+      "accuracy": 43.5,
+      "correct": 87,
+      "total": 200,
+      "mix_ratio": null,
+      "k": null,
+      "sum_tokens": 63497,
+      "mean_tokens": 317.485,
+      "seconds": 1692.436439930003,
+      "paper_accuracy": 70.4
+    },
+    "upper": {
+      "accuracy": 26.0,
+      "correct": 52,
+      "total": 200,
+      "mix_ratio": 0.1,
+      "k": 4,
+      "sum_tokens": 44749,
+      "mean_tokens": 223.745,
+      "seconds": 576.279450131995,
+      "paper_accuracy": 70.1
+    },
+    "lower": {
+      "accuracy": 23.5,
+      "correct": 47,
+      "total": 200,
+      "mix_ratio": 0.3,
+      "k": 4,
+      "sum_tokens": 44871,
+      "mean_tokens": 224.355,
+      "seconds": 751.986382203002,
+      "paper_accuracy": 70.6
+    },
+    "empirical": {
+      "accuracy": 28.0,
+      "correct": 56,
+      "total": 200,
+      "mix_ratio": 0.2,
+      "k": 4,
+      "sum_tokens": 46006,
+      "mean_tokens": 230.03,
+      "seconds": 825.716294140002,
+      "paper_accuracy": 71.4
+    }
+  },
+  "timings": {
+    "total_seconds": 10412.754235616998,
+    "corpus_seconds": 420.91202223599976,
+    "hmm_seconds": 985.962587449998,
+    "strategy_seconds": {
+      "none": 764.2587099209995,
+      "greedy": 728.431189734998,
+      "top_k": 717.1329194099962,
+      "top_p": 906.2201165750012,
+      "min_p": 1100.6948894029993,
+      "p_less": 938.4640387949985,
+      "top_h": 1692.436439930003,
+      "upper": 576.279450131995,
+      "lower": 751.986382203002,
+      "empirical": 825.716294140002
+    }
+  },
+  "paper_reference_model": "Mistral-7B-v0.3"
+}

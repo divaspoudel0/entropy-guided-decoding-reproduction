@@ -8,12 +8,69 @@ def _probabilities(logits: torch.Tensor) -> torch.Tensor:
     return torch.softmax(logits.float(), dim=-1)
 
 
+def _top_k_probabilities(probabilities: torch.Tensor, top_k: int):
+    values, indices = torch.topk(probabilities, k=top_k, dim=-1)
+    renormalized = values / values.sum(dim=-1, keepdim=True).clamp_min(1e-30)
+    return values, renormalized, indices
+
+
+def _p_less_tokens(probabilities: torch.Tensor, top_k: int) -> torch.Tensor:
+    values, renormalized, indices = _top_k_probabilities(probabilities, top_k)
+    threshold = (renormalized * renormalized).sum(dim=-1, keepdim=True)
+    filtered = renormalized * (renormalized >= threshold)
+    filtered = filtered / filtered.sum(dim=-1, keepdim=True).clamp_min(1e-30)
+    sampled = torch.multinomial(filtered, num_samples=1)
+    return indices.gather(-1, sampled).squeeze(-1)
+
+
+def _top_h_keep_counts(values: torch.Tensor, alpha: float):
+    counts = []
+    for row in values:
+        mass = row.sum()
+        renormalized = row / mass.clamp_min(1e-30)
+        entropy_top = -(
+            renormalized * torch.log2(renormalized.clamp_min(1e-30))
+        ).sum()
+        tau = ((entropy_top - torch.log2(mass.clamp_min(1e-30))) * mass) * alpha
+        cumulative_term = -row[0] * torch.log2(row[0].clamp_min(1e-30))
+        cumulative_mass = row[0]
+        count = 1
+        for position in range(1, row.shape[0]):
+            probability = row[position].clamp_min(1e-30)
+            cumulative_term = cumulative_term - probability * torch.log2(probability)
+            cumulative_mass = cumulative_mass + probability
+            entropy = cumulative_term / cumulative_mass + torch.log2(
+                cumulative_mass.clamp_min(1e-30)
+            )
+            limit = tau / cumulative_mass + torch.log2(
+                cumulative_mass.clamp_min(1e-30)
+            )
+            if bool(entropy > limit):
+                break
+            count = position + 1
+        counts.append(count)
+    return counts
+
+
+def _top_h_tokens(probabilities: torch.Tensor, top_k: int, alpha: float) -> torch.Tensor:
+    values, renormalized, indices = _top_k_probabilities(probabilities, top_k)
+    counts = _top_h_keep_counts(values, alpha)
+    positions = torch.arange(top_k, device=values.device).unsqueeze(0)
+    counts_tensor = torch.tensor(counts, device=values.device).unsqueeze(1)
+    mask = positions < counts_tensor
+    filtered = renormalized * mask
+    filtered = filtered / filtered.sum(dim=-1, keepdim=True).clamp_min(1e-30)
+    sampled = torch.multinomial(filtered, num_samples=1)
+    return indices.gather(-1, sampled).squeeze(-1)
+
+
 def sample_next_tokens(
     logits: torch.Tensor,
     strategy: str,
     top_k: int = 50,
     top_p: float = 0.9,
     min_p: float = 0.1,
+    top_h_alpha: float = 0.4,
 ):
     if strategy == "greedy":
         return torch.argmax(logits, dim=-1)
@@ -42,6 +99,10 @@ def sample_next_tokens(
         filtered = probabilities * mask
         filtered = filtered / filtered.sum(dim=-1, keepdim=True).clamp_min(1e-30)
         return torch.multinomial(filtered, num_samples=1).squeeze(-1)
+    if strategy == "p_less":
+        return _p_less_tokens(_probabilities(logits), top_k)
+    if strategy == "top_h":
+        return _top_h_tokens(_probabilities(logits), top_k, top_h_alpha)
     raise ValueError(f"Unsupported base sampling strategy {strategy}")
 
 
@@ -91,6 +152,7 @@ def generate_texts(
     top_k: int = 50,
     top_p: float = 0.9,
     min_p: float = 0.1,
+    top_h_alpha: float = 0.4,
     hmm=None,
     horizon: int = 4,
     mix_ratio: float = 0.0,
@@ -169,6 +231,7 @@ def generate_texts(
                     top_k=top_k,
                     top_p=top_p,
                     min_p=min_p,
+                    top_h_alpha=top_h_alpha,
                 )
             next_tokens = torch.where(
                 active,

@@ -36,6 +36,21 @@ TABLE_TWO = {
     },
 }
 
+TABLE_TWO["Qwen/Qwen2.5-7B"] = TABLE_TWO["Qwen/Qwen2.5-7B-Instruct"]
+TABLE_TWO["mistralai/Mistral-7B-v0.3"] = TABLE_TWO["mistralai/Mistral-7B-Instruct-v0.3"]
+TABLE_TWO["meta-llama/Llama-3.1-8B"] = {
+    "gsm8k": {
+        "upper": {"mix_ratio": -0.05, "k": 4},
+        "lower": {"mix_ratio": -0.1, "k": 8},
+        "empirical": {"mix_ratio": -0.1, "k": 8},
+    },
+    "csqa": {
+        "upper": {"mix_ratio": 0.1, "k": 8},
+        "lower": {"mix_ratio": -0.1, "k": 4},
+        "empirical": {"mix_ratio": 0.05, "k": 8},
+    },
+}
+
 PAPER_TABLE_ONE = {
     "Qwen/Qwen2.5-7B-Instruct": {
         "gsm8k": {
@@ -43,6 +58,8 @@ PAPER_TABLE_ONE = {
             "top_k": 88.5,
             "top_p": 89.3,
             "min_p": 89.2,
+            "p_less": 89.5,
+            "top_h": 89.5,
             "upper": 89.7,
             "lower": 88.5,
             "empirical": 89.3,
@@ -52,6 +69,8 @@ PAPER_TABLE_ONE = {
             "top_k": 81.6,
             "top_p": 81.7,
             "min_p": 80.7,
+            "p_less": 81.4,
+            "top_h": 81.5,
             "upper": 79.8,
             "lower": 81.1,
             "empirical": 82.3,
@@ -63,6 +82,8 @@ PAPER_TABLE_ONE = {
             "top_k": 67.2,
             "top_p": 66.7,
             "min_p": 68.6,
+            "p_less": 70.6,
+            "top_h": 69.7,
             "upper": 70.6,
             "lower": 70.0,
             "empirical": 68.5,
@@ -72,10 +93,41 @@ PAPER_TABLE_ONE = {
             "top_k": 71.1,
             "top_p": 70.1,
             "min_p": 70.4,
+            "p_less": 70.4,
+            "top_h": 70.4,
             "upper": 70.1,
             "lower": 70.6,
             "empirical": 71.4,
         },
+    },
+}
+
+PAPER_TABLE_ONE["Qwen/Qwen2.5-7B"] = PAPER_TABLE_ONE["Qwen/Qwen2.5-7B-Instruct"]
+PAPER_TABLE_ONE["mistralai/Mistral-7B-v0.3"] = PAPER_TABLE_ONE[
+    "mistralai/Mistral-7B-Instruct-v0.3"
+]
+PAPER_TABLE_ONE["meta-llama/Llama-3.1-8B"] = {
+    "gsm8k": {
+        "none": 85.6,
+        "top_k": 85.1,
+        "top_p": 86.7,
+        "min_p": 87.8,
+        "p_less": 87.6,
+        "top_h": 87.7,
+        "upper": 85.4,
+        "lower": 85.4,
+        "empirical": 85.6,
+    },
+    "csqa": {
+        "none": 75.4,
+        "top_k": 75.4,
+        "top_p": 77.0,
+        "min_p": 75.9,
+        "p_less": 77.6,
+        "top_h": 77.3,
+        "upper": 76.3,
+        "lower": 74.6,
+        "empirical": 75.3,
     },
 }
 
@@ -271,6 +323,7 @@ def run_decoding_experiment(
             "top_k": 50,
             "top_p": 0.9,
             "min_p": 0.1,
+            "top_h_alpha": 0.4,
             "candidate_set": "top-50 raw logits for entropy-guided strategies",
             "horizon_convention": "k generated tokens after the candidate token",
         },
@@ -284,6 +337,10 @@ def run_decoding_experiment(
         "corpus": corpus_summary,
         "strategies": strategy_results,
         "timings": timings,
-        "paper_reference_model": "Mistral-7B-v0.3" if "Mistral" in model_id else "Qwen2.5-7B",
+        "paper_reference_model": (
+            "Llama3.1-8B"
+            if "Llama" in model_id
+            else ("Mistral-7B-v0.3" if "Mistral" in model_id else "Qwen2.5-7B")
+        ),
     }
     return summary, predictions

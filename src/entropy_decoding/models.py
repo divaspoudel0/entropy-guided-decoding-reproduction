@@ -1,15 +1,20 @@
+import os
+
 import torch
 from transformers import AutoModelForCausalLM, AutoTokenizer
 
 
 def load_model_and_tokenizer(model_id: str, device: str = "cuda", dtype=torch.bfloat16):
-    tokenizer = AutoTokenizer.from_pretrained(model_id, use_fast=True)
+    hf_token = os.environ.get("HF_TOKEN") or os.environ.get("HUGGING_FACE_HUB_TOKEN") or None
+    print(f"[model] hf_token_configured={hf_token is not None}", flush=True)
+    tokenizer = AutoTokenizer.from_pretrained(model_id, use_fast=True, token=hf_token)
     if tokenizer.pad_token is None:
         tokenizer.pad_token = tokenizer.eos_token
     tokenizer.padding_side = "left"
     model = AutoModelForCausalLM.from_pretrained(
         model_id,
         dtype=dtype,
+        token=hf_token,
     )
     model.to(device)
     model.eval()

@@ -2166,5 +2166,3527 @@
         "bootstrap_samples": 10000
       }
     }
+  },
+  {
+    "key": "qwen_gsm8k_base",
+    "run_id": "6288ee08-8f9a-4e29-93ab-8d87c053c83e",
+    "indices": [
+      9,
+      20,
+      25,
+      30,
+      33,
+      45,
+      46,
+      47,
+      53,
+      58,
+      64,
+      72,
+      77,
+      86,
+      89,
+      99,
+      102,
+      103,
+      104,
+      109,
+      131,
+      132,
+      138,
+      147,
+      153,
+      156,
+      164,
+      178,
+      180,
+      181,
+      188,
+      190,
+      192,
+      203,
+      211,
+      213,
+      215,
+      222,
+      229,
+      232,
+      239,
+      245,
+      249,
+      254,
+      266,
+      271,
+      279,
+      286,
+      292,
+      299,
+      308,
+      317,
+      326,
+      332,
+      344,
+      355,
+      361,
+      367,
+      370,
+      371,
+      381,
+      383,
+      389,
+      392,
+      409,
+      418,
+      422,
+      423,
+      427,
+      449,
+      451,
+      466,
+      468,
+      478,
+      484,
+      487,
+      502,
+      503,
+      511,
+      515,
+      529,
+      535,
+      542,
+      547,
+      551,
+      553,
+      556,
+      572,
+      577,
+      584,
+      590,
+      593,
+      595,
+      603,
+      606,
+      607,
+      610,
+      613,
+      620,
+      623,
+      633,
+      634,
+      645,
+      652,
+      661,
+      667,
+      672,
+      679,
+      690,
+      696,
+      698,
+      702,
+      707,
+      708,
+      728,
+      747,
+      764,
+      766,
+      775,
+      776,
+      784,
+      788,
+      789,
+      795,
+      801,
+      802,
+      807,
+      809,
+      811,
+      813,
+      827,
+      830,
+      836,
+      842,
+      843,
+      858,
+      862,
+      864,
+      887,
+      888,
+      889,
+      901,
+      902,
+      915,
+      925,
+      926,
+      927,
+      931,
+      942,
+      946,
+      947,
+      958,
+      960,
+      979,
+      993,
+      996,
+      1000,
+      1002,
+      1003,
+      1009,
+      1012,
+      1029,
+      1043,
+      1045,
+      1048,
+      1056,
+      1081,
+      1083,
+      1095,
+      1100,
+      1115,
+      1133,
+      1135,
+      1151,
+      1155,
+      1157,
+      1160,
+      1178,
+      1179,
+      1181,
+      1184,
+      1185,
+      1188,
+      1192,
+      1199,
+      1203,
+      1218,
+      1226,
+      1232,
+      1236,
+      1250,
+      1252,
+      1254,
+      1259,
+      1265,
+      1272,
+      1277,
+      1285,
+      1298,
+      1306
+    ],
+    "results": {
+      "task": "decoding",
+      "model_id": "Qwen/Qwen2.5-7B",
+      "model_substitution": "exact paper checkpoint Qwen/Qwen2.5-7B (base); no substitution",
+      "dataset": "gsm8k",
+      "split": "test",
+      "sample_size": 200,
+      "seed": 20261219,
+      "decoding": {
+        "max_new_tokens": 512,
+        "batch_size": 8,
+        "temperature": 1.0,
+        "top_k": 50,
+        "top_p": 0.9,
+        "min_p": 0.1,
+        "top_h_alpha": 0.4,
+        "candidate_set": "top-50 raw logits for entropy-guided strategies",
+        "horizon_convention": "k generated tokens after the candidate token"
+      },
+      "hmm": {
+        "num_states": 32,
+        "em_iterations": 24,
+        "vocab_size": 152064,
+        "pad_token_id": 151643,
+        "em_history": [
+          {
+            "iteration": 1,
+            "total_log_likelihood": -450455.876953125,
+            "mean_log_likelihood_per_token": -6.232440602041134
+          },
+          {
+            "iteration": 2,
+            "total_log_likelihood": -422351.5546875,
+            "mean_log_likelihood_per_token": -5.8435933738377885
+          },
+          {
+            "iteration": 3,
+            "total_log_likelihood": -406116.962890625,
+            "mean_log_likelihood_per_token": -5.61897397325011
+          },
+          {
+            "iteration": 4,
+            "total_log_likelihood": -378142.099609375,
+            "mean_log_likelihood_per_token": -5.23191792032452
+          },
+          {
+            "iteration": 5,
+            "total_log_likelihood": -357929.416015625,
+            "mean_log_likelihood_per_token": -4.952258232547803
+          },
+          {
+            "iteration": 6,
+            "total_log_likelihood": -350079.41015625,
+            "mean_log_likelihood_per_token": -4.843646717530715
+          },
+          {
+            "iteration": 7,
+            "total_log_likelihood": -346852.580078125,
+            "mean_log_likelihood_per_token": -4.799000775888608
+          },
+          {
+            "iteration": 8,
+            "total_log_likelihood": -345379.5234375,
+            "mean_log_likelihood_per_token": -4.778619783019259
+          },
+          {
+            "iteration": 9,
+            "total_log_likelihood": -344246.310546875,
+            "mean_log_likelihood_per_token": -4.762940817793942
+          },
+          {
+            "iteration": 10,
+            "total_log_likelihood": -343515.359375,
+            "mean_log_likelihood_per_token": -4.752827485956611
+          },
+          {
+            "iteration": 11,
+            "total_log_likelihood": -342885.69921875,
+            "mean_log_likelihood_per_token": -4.744115601565527
+          },
+          {
+            "iteration": 12,
+            "total_log_likelihood": -342267.99609375,
+            "mean_log_likelihood_per_token": -4.735569152882699
+          },
+          {
+            "iteration": 13,
+            "total_log_likelihood": -341722.1640625,
+            "mean_log_likelihood_per_token": -4.7280171019771435
+          },
+          {
+            "iteration": 14,
+            "total_log_likelihood": -341313.994140625,
+            "mean_log_likelihood_per_token": -4.7223697235683355
+          },
+          {
+            "iteration": 15,
+            "total_log_likelihood": -340960.271484375,
+            "mean_log_likelihood_per_token": -4.717475669439025
+          },
+          {
+            "iteration": 16,
+            "total_log_likelihood": -340645.560546875,
+            "mean_log_likelihood_per_token": -4.713121375655473
+          },
+          {
+            "iteration": 17,
+            "total_log_likelihood": -340346.291015625,
+            "mean_log_likelihood_per_token": -4.708980726875104
+          },
+          {
+            "iteration": 18,
+            "total_log_likelihood": -340040.017578125,
+            "mean_log_likelihood_per_token": -4.704743173088231
+          },
+          {
+            "iteration": 19,
+            "total_log_likelihood": -339734.763671875,
+            "mean_log_likelihood_per_token": -4.700519725384291
+          },
+          {
+            "iteration": 20,
+            "total_log_likelihood": -339415.927734375,
+            "mean_log_likelihood_per_token": -4.696108358713474
+          },
+          {
+            "iteration": 21,
+            "total_log_likelihood": -339058.90625,
+            "mean_log_likelihood_per_token": -4.69116866248824
+          },
+          {
+            "iteration": 22,
+            "total_log_likelihood": -338720.857421875,
+            "mean_log_likelihood_per_token": -4.68649146911665
+          },
+          {
+            "iteration": 23,
+            "total_log_likelihood": -338424.375,
+            "mean_log_likelihood_per_token": -4.682389382367591
+          },
+          {
+            "iteration": 24,
+            "total_log_likelihood": -338200.484375,
+            "mean_log_likelihood_per_token": -4.679291664937185
+          }
+        ]
+      },
+      "corpus": {
+        "num_prompts": 256,
+        "num_sequences": 256,
+        "total_tokens": 72276,
+        "generated_tokens": 46384,
+        "mean_sequence_length": 282.328125
+      },
+      "strategies": {
+        "none": {
+          "accuracy": 33.0,
+          "correct": 66,
+          "total": 200,
+          "mix_ratio": null,
+          "k": null,
+          "sum_tokens": 73834,
+          "mean_tokens": 369.17,
+          "seconds": 809.3195688929991,
+          "paper_accuracy": 88.9,
+          "wilson_95": [
+            26.857425870603958,
+            39.78331522622312
+          ]
+        },
+        "greedy": {
+          "accuracy": 70.5,
+          "correct": 141,
+          "total": 200,
+          "mix_ratio": null,
+          "k": null,
+          "sum_tokens": 57942,
+          "mean_tokens": 289.71,
+          "seconds": 745.7400859150002,
+          "paper_accuracy": null,
+          "wilson_95": [
+            63.84128547538121,
+            76.38605614315084
+          ]
+        },
+        "top_k": {
+          "accuracy": 43.5,
+          "correct": 87,
+          "total": 200,
+          "mix_ratio": null,
+          "k": null,
+          "sum_tokens": 67366,
+          "mean_tokens": 336.83,
+          "seconds": 795.7963914409993,
+          "paper_accuracy": 88.5,
+          "wilson_95": [
+            36.815725502699074,
+            50.4292637402054
+          ]
+        },
+        "top_p": {
+          "accuracy": 45.5,
+          "correct": 91,
+          "total": 200,
+          "mix_ratio": null,
+          "k": null,
+          "sum_tokens": 71219,
+          "mean_tokens": 356.095,
+          "seconds": 799.3479125990016,
+          "paper_accuracy": 89.3,
+          "wilson_95": [
+            38.7482193098835,
+            52.4213886275119
+          ]
+        },
+        "min_p": {
+          "accuracy": 50.5,
+          "correct": 101,
+          "total": 200,
+          "mix_ratio": null,
+          "k": null,
+          "sum_tokens": 67013,
+          "mean_tokens": 335.065,
+          "seconds": 764.891720476,
+          "paper_accuracy": 89.2,
+          "wilson_95": [
+            43.62700003352749,
+            57.35415464009526
+          ]
+        },
+        "p_less": {
+          "accuracy": 71.0,
+          "correct": 142,
+          "total": 200,
+          "mix_ratio": null,
+          "k": null,
+          "sum_tokens": 57145,
+          "mean_tokens": 285.725,
+          "seconds": 665.4339537240012,
+          "paper_accuracy": 89.5,
+          "wilson_95": [
+            64.36252189922268,
+            76.84597439293212
+          ]
+        },
+        "top_h": {
+          "accuracy": 62.5,
+          "correct": 125,
+          "total": 200,
+          "mix_ratio": null,
+          "k": null,
+          "sum_tokens": 61991,
+          "mean_tokens": 309.955,
+          "seconds": 1951.1842927459948,
+          "paper_accuracy": 89.5,
+          "wilson_95": [
+            55.61430369897816,
+            68.91456314159018
+          ]
+        },
+        "upper": {
+          "accuracy": 40.5,
+          "correct": 81,
+          "total": 200,
+          "mix_ratio": 0.1,
+          "k": 4,
+          "sum_tokens": 69523,
+          "mean_tokens": 347.615,
+          "seconds": 780.093383874002,
+          "paper_accuracy": 89.7,
+          "wilson_95": [
+            33.937771282506766,
+            47.420289918661304
+          ]
+        },
+        "lower": {
+          "accuracy": 45.5,
+          "correct": 91,
+          "total": 200,
+          "mix_ratio": -0.05,
+          "k": 4,
+          "sum_tokens": 71324,
+          "mean_tokens": 356.62,
+          "seconds": 979.3383222789998,
+          "paper_accuracy": 88.5,
+          "wilson_95": [
+            38.7482193098835,
+            52.4213886275119
+          ]
+        },
+        "empirical": {
+          "accuracy": 35.0,
+          "correct": 70,
+          "total": 200,
+          "mix_ratio": -0.3,
+          "k": 4,
+          "sum_tokens": 75438,
+          "mean_tokens": 377.19,
+          "seconds": 1095.0094313199952,
+          "paper_accuracy": 89.3,
+          "wilson_95": [
+            28.728824127358077,
+            41.836535663959914
+          ]
+        }
+      },
+      "timings": {
+        "total_seconds": 10009.222770659002,
+        "corpus_seconds": 374.75934307100033,
+        "hmm_seconds": 184.91457884899864,
+        "strategy_seconds": {
+          "none": 809.3195688929991,
+          "greedy": 745.7400859150002,
+          "top_k": 795.7963914409993,
+          "top_p": 799.3479125990016,
+          "min_p": 764.891720476,
+          "p_less": 665.4339537240012,
+          "top_h": 1951.1842927459948,
+          "upper": 780.093383874002,
+          "lower": 979.3383222789998,
+          "empirical": 1095.0094313199952
+        }
+      },
+      "paper_reference_model": "Qwen2.5-7B"
+    },
+    "paired_vs_top_k": {
+      "none": {
+        "delta_points": -10.5,
+        "ci_low_points": -19.5,
+        "ci_high_points": -1.5,
+        "bootstrap_samples": 10000
+      },
+      "greedy": {
+        "delta_points": 27.0,
+        "ci_low_points": 18.5,
+        "ci_high_points": 35.5,
+        "bootstrap_samples": 10000
+      },
+      "top_p": {
+        "delta_points": 2.0,
+        "ci_low_points": -7.5,
+        "ci_high_points": 11.5,
+        "bootstrap_samples": 10000
+      },
+      "min_p": {
+        "delta_points": 7.000000000000001,
+        "ci_low_points": -3.0,
+        "ci_high_points": 16.5,
+        "bootstrap_samples": 10000
+      },
+      "p_less": {
+        "delta_points": 27.500000000000004,
+        "ci_low_points": 19.0,
+        "ci_high_points": 36.0,
+        "bootstrap_samples": 10000
+      },
+      "top_h": {
+        "delta_points": 19.0,
+        "ci_low_points": 10.5,
+        "ci_high_points": 27.500000000000004,
+        "bootstrap_samples": 10000
+      },
+      "upper": {
+        "delta_points": -3.0,
+        "ci_low_points": -11.5,
+        "ci_high_points": 5.5,
+        "bootstrap_samples": 10000
+      },
+      "lower": {
+        "delta_points": 2.0,
+        "ci_low_points": -7.5,
+        "ci_high_points": 12.0,
+        "bootstrap_samples": 10000
+      },
+      "empirical": {
+        "delta_points": -8.5,
+        "ci_low_points": -17.5,
+        "ci_high_points": 0.5,
+        "bootstrap_samples": 10000
+      }
+    }
+  },
+  {
+    "key": "qwen_csqa_base",
+    "run_id": "fc202842-8806-4546-845c-02247e15987f",
+    "indices": [
+      2,
+      9,
+      20,
+      33,
+      34,
+      42,
+      45,
+      49,
+      51,
+      60,
+      69,
+      75,
+      77,
+      86,
+      87,
+      89,
+      90,
+      98,
+      99,
+      100,
+      103,
+      118,
+      123,
+      145,
+      147,
+      155,
+      156,
+      157,
+      158,
+      166,
+      171,
+      180,
+      190,
+      192,
+      201,
+      203,
+      207,
+      211,
+      215,
+      216,
+      218,
+      222,
+      224,
+      229,
+      231,
+      237,
+      239,
+      243,
+      254,
+      264,
+      271,
+      279,
+      285,
+      288,
+      292,
+      293,
+      310,
+      311,
+      329,
+      352,
+      363,
+      364,
+      369,
+      370,
+      371,
+      372,
+      377,
+      388,
+      391,
+      402,
+      426,
+      435,
+      441,
+      451,
+      452,
+      455,
+      457,
+      461,
+      462,
+      465,
+      466,
+      480,
+      487,
+      509,
+      512,
+      518,
+      519,
+      521,
+      531,
+      553,
+      556,
+      566,
+      572,
+      577,
+      580,
+      584,
+      593,
+      594,
+      599,
+      601,
+      605,
+      607,
+      610,
+      615,
+      625,
+      627,
+      636,
+      644,
+      652,
+      656,
+      658,
+      669,
+      672,
+      673,
+      677,
+      683,
+      690,
+      701,
+      702,
+      721,
+      725,
+      730,
+      734,
+      745,
+      756,
+      759,
+      760,
+      769,
+      784,
+      786,
+      790,
+      792,
+      797,
+      806,
+      809,
+      825,
+      830,
+      833,
+      836,
+      838,
+      843,
+      844,
+      851,
+      853,
+      856,
+      859,
+      866,
+      879,
+      881,
+      887,
+      889,
+      899,
+      902,
+      919,
+      930,
+      932,
+      941,
+      945,
+      947,
+      948,
+      951,
+      954,
+      961,
+      973,
+      988,
+      998,
+      1004,
+      1006,
+      1009,
+      1015,
+      1017,
+      1023,
+      1027,
+      1033,
+      1036,
+      1045,
+      1061,
+      1070,
+      1073,
+      1088,
+      1097,
+      1101,
+      1105,
+      1107,
+      1115,
+      1120,
+      1138,
+      1144,
+      1145,
+      1148,
+      1157,
+      1160,
+      1170,
+      1177,
+      1179,
+      1186,
+      1194,
+      1195,
+      1208,
+      1214
+    ],
+    "results": {
+      "task": "decoding",
+      "model_id": "Qwen/Qwen2.5-7B",
+      "model_substitution": "exact paper checkpoint Qwen/Qwen2.5-7B (base); no substitution",
+      "dataset": "csqa",
+      "split": "validation",
+      "sample_size": 200,
+      "seed": 20261219,
+      "decoding": {
+        "max_new_tokens": 512,
+        "batch_size": 8,
+        "temperature": 1.0,
+        "top_k": 50,
+        "top_p": 0.9,
+        "min_p": 0.1,
+        "top_h_alpha": 0.4,
+        "candidate_set": "top-50 raw logits for entropy-guided strategies",
+        "horizon_convention": "k generated tokens after the candidate token"
+      },
+      "hmm": {
+        "num_states": 32,
+        "em_iterations": 24,
+        "vocab_size": 152064,
+        "pad_token_id": 151643,
+        "em_history": [
+          {
+            "iteration": 1,
+            "total_log_likelihood": -375091.904296875,
+            "mean_log_likelihood_per_token": -6.241233702671842
+          },
+          {
+            "iteration": 2,
+            "total_log_likelihood": -351692.193359375,
+            "mean_log_likelihood_per_token": -5.851880952418093
+          },
+          {
+            "iteration": 3,
+            "total_log_likelihood": -339826.34765625,
+            "mean_log_likelihood_per_token": -5.654442630597015
+          },
+          {
+            "iteration": 4,
+            "total_log_likelihood": -315272.310546875,
+            "mean_log_likelihood_per_token": -5.245882802490474
+          },
+          {
+            "iteration": 5,
+            "total_log_likelihood": -293888.791015625,
+            "mean_log_likelihood_per_token": -4.890077888411205
+          },
+          {
+            "iteration": 6,
+            "total_log_likelihood": -288350.876953125,
+            "mean_log_likelihood_per_token": -4.797931362470673
+          },
+          {
+            "iteration": 7,
+            "total_log_likelihood": -286447.00390625,
+            "mean_log_likelihood_per_token": -4.766252415285612
+          },
+          {
+            "iteration": 8,
+            "total_log_likelihood": -285488.6552734375,
+            "mean_log_likelihood_per_token": -4.7503062492460355
+          },
+          {
+            "iteration": 9,
+            "total_log_likelihood": -284864.990234375,
+            "mean_log_likelihood_per_token": -4.739928954464717
+          },
+          {
+            "iteration": 10,
+            "total_log_likelihood": -284320.716796875,
+            "mean_log_likelihood_per_token": -4.73087267337019
+          },
+          {
+            "iteration": 11,
+            "total_log_likelihood": -283816.8427734375,
+            "mean_log_likelihood_per_token": -4.722488606689587
+          },
+          {
+            "iteration": 12,
+            "total_log_likelihood": -283287.2705078125,
+            "mean_log_likelihood_per_token": -4.71367694151005
+          },
+          {
+            "iteration": 13,
+            "total_log_likelihood": -282857.599609375,
+            "mean_log_likelihood_per_token": -4.706527556354931
+          },
+          {
+            "iteration": 14,
+            "total_log_likelihood": -282568.9775390625,
+            "mean_log_likelihood_per_token": -4.70172511254867
+          },
+          {
+            "iteration": 15,
+            "total_log_likelihood": -282332.61328125,
+            "mean_log_likelihood_per_token": -4.697792197561523
+          },
+          {
+            "iteration": 16,
+            "total_log_likelihood": -282113.2734375,
+            "mean_log_likelihood_per_token": -4.694142555408576
+          },
+          {
+            "iteration": 17,
+            "total_log_likelihood": -281892.978515625,
+            "mean_log_likelihood_per_token": -4.690477021508261
+          },
+          {
+            "iteration": 18,
+            "total_log_likelihood": -281712.64453125,
+            "mean_log_likelihood_per_token": -4.687476406117407
+          },
+          {
+            "iteration": 19,
+            "total_log_likelihood": -281580.8671875,
+            "mean_log_likelihood_per_token": -4.685283734962312
+          },
+          {
+            "iteration": 20,
+            "total_log_likelihood": -281476.39453125,
+            "mean_log_likelihood_per_token": -4.683545392290221
+          },
+          {
+            "iteration": 21,
+            "total_log_likelihood": -281393.1943359375,
+            "mean_log_likelihood_per_token": -4.682161006604727
+          },
+          {
+            "iteration": 22,
+            "total_log_likelihood": -281309.8720703125,
+            "mean_log_likelihood_per_token": -4.680774589765429
+          },
+          {
+            "iteration": 23,
+            "total_log_likelihood": -281213.671875,
+            "mean_log_likelihood_per_token": -4.679173894324364
+          },
+          {
+            "iteration": 24,
+            "total_log_likelihood": -281093.8505859375,
+            "mean_log_likelihood_per_token": -4.677180162497504
+          }
+        ]
+      },
+      "corpus": {
+        "num_prompts": 256,
+        "num_sequences": 256,
+        "total_tokens": 60099,
+        "generated_tokens": 33595,
+        "mean_sequence_length": 234.76171875
+      },
+      "strategies": {
+        "none": {
+          "accuracy": 63.5,
+          "correct": 127,
+          "total": 200,
+          "mix_ratio": null,
+          "k": null,
+          "sum_tokens": 41485,
+          "mean_tokens": 207.425,
+          "seconds": 649.5843337039987,
+          "paper_accuracy": 82.2,
+          "wilson_95": [
+            56.6317026527406,
+            69.8594735350732
+          ]
+        },
+        "greedy": {
+          "accuracy": 82.0,
+          "correct": 164,
+          "total": 200,
+          "mix_ratio": null,
+          "k": null,
+          "sum_tokens": 32720,
+          "mean_tokens": 163.6,
+          "seconds": 366.61129978700046,
+          "paper_accuracy": null,
+          "wilson_95": [
+            76.0885249712751,
+            86.70537414057982
+          ]
+        },
+        "top_k": {
+          "accuracy": 69.5,
+          "correct": 139,
+          "total": 200,
+          "mix_ratio": null,
+          "k": null,
+          "sum_tokens": 39699,
+          "mean_tokens": 198.495,
+          "seconds": 666.5159461510011,
+          "paper_accuracy": 81.6,
+          "wilson_95": [
+            62.801447902021636,
+            75.46358436926496
+          ]
+        },
+        "top_p": {
+          "accuracy": 66.0,
+          "correct": 132,
+          "total": 200,
+          "mix_ratio": null,
+          "k": null,
+          "sum_tokens": 35510,
+          "mean_tokens": 177.55,
+          "seconds": 642.5555386650012,
+          "paper_accuracy": 81.7,
+          "wilson_95": [
+            59.18849552683626,
+            72.2084540290912
+          ]
+        },
+        "min_p": {
+          "accuracy": 74.5,
+          "correct": 149,
+          "total": 200,
+          "mix_ratio": null,
+          "k": null,
+          "sum_tokens": 30741,
+          "mean_tokens": 153.705,
+          "seconds": 499.5726101930013,
+          "paper_accuracy": 80.7,
+          "wilson_95": [
+            68.03707417954529,
+            80.03950482796866
+          ]
+        },
+        "p_less": {
+          "accuracy": 83.5,
+          "correct": 167,
+          "total": 200,
+          "mix_ratio": null,
+          "k": null,
+          "sum_tokens": 30682,
+          "mean_tokens": 153.41,
+          "seconds": 372.94265271900076,
+          "paper_accuracy": 81.4,
+          "wilson_95": [
+            77.73421846094045,
+            88.00314467178268
+          ]
+        },
+        "top_h": {
+          "accuracy": 82.5,
+          "correct": 165,
+          "total": 200,
+          "mix_ratio": null,
+          "k": null,
+          "sum_tokens": 27734,
+          "mean_tokens": 138.67,
+          "seconds": 1105.4141672149963,
+          "paper_accuracy": 81.5,
+          "wilson_95": [
+            76.63556885175099,
+            87.13948493372666
+          ]
+        },
+        "upper": {
+          "accuracy": 52.0,
+          "correct": 104,
+          "total": 200,
+          "mix_ratio": -0.2,
+          "k": 8,
+          "sum_tokens": 37163,
+          "mean_tokens": 185.815,
+          "seconds": 573.4342609279993,
+          "paper_accuracy": 79.8,
+          "wilson_95": [
+            45.10378507281424,
+            58.820833621676705
+          ]
+        },
+        "lower": {
+          "accuracy": 49.5,
+          "correct": 99,
+          "total": 200,
+          "mix_ratio": -0.2,
+          "k": 8,
+          "sum_tokens": 37414,
+          "mean_tokens": 187.07,
+          "seconds": 635.665611700002,
+          "paper_accuracy": 81.1,
+          "wilson_95": [
+            42.64584535990475,
+            56.37299996647251
+          ]
+        },
+        "empirical": {
+          "accuracy": 66.5,
+          "correct": 133,
+          "total": 200,
+          "mix_ratio": -0.05,
+          "k": 4,
+          "sum_tokens": 39972,
+          "mean_tokens": 199.86,
+          "seconds": 606.1326436599993,
+          "paper_accuracy": 82.3,
+          "wilson_95": [
+            59.70219120796653,
+            72.67591302158368
+          ]
+        }
+      },
+      "timings": {
+        "total_seconds": 6659.386414295001,
+        "corpus_seconds": 373.6117507479976,
+        "hmm_seconds": 103.92070567799965,
+        "strategy_seconds": {
+          "none": 649.5843337039987,
+          "greedy": 366.61129978700046,
+          "top_k": 666.5159461510011,
+          "top_p": 642.5555386650012,
+          "min_p": 499.5726101930013,
+          "p_less": 372.94265271900076,
+          "top_h": 1105.4141672149963,
+          "upper": 573.4342609279993,
+          "lower": 635.665611700002,
+          "empirical": 606.1326436599993
+        }
+      },
+      "paper_reference_model": "Qwen2.5-7B"
+    },
+    "paired_vs_top_k": {
+      "none": {
+        "delta_points": -6.0,
+        "ci_low_points": -14.499999999999998,
+        "ci_high_points": 2.0,
+        "bootstrap_samples": 10000
+      },
+      "greedy": {
+        "delta_points": 12.5,
+        "ci_low_points": 6.0,
+        "ci_high_points": 19.0,
+        "bootstrap_samples": 10000
+      },
+      "top_p": {
+        "delta_points": -3.5000000000000004,
+        "ci_low_points": -11.0,
+        "ci_high_points": 4.0,
+        "bootstrap_samples": 10000
+      },
+      "min_p": {
+        "delta_points": 5.0,
+        "ci_low_points": -2.0,
+        "ci_high_points": 12.0,
+        "bootstrap_samples": 10000
+      },
+      "p_less": {
+        "delta_points": 14.000000000000002,
+        "ci_low_points": 7.5,
+        "ci_high_points": 21.0,
+        "bootstrap_samples": 10000
+      },
+      "top_h": {
+        "delta_points": 13.0,
+        "ci_low_points": 6.0,
+        "ci_high_points": 20.0,
+        "bootstrap_samples": 10000
+      },
+      "upper": {
+        "delta_points": -17.5,
+        "ci_low_points": -26.0,
+        "ci_high_points": -8.987500000000182,
+        "bootstrap_samples": 10000
+      },
+      "lower": {
+        "delta_points": -20.0,
+        "ci_low_points": -28.499999999999996,
+        "ci_high_points": -11.5,
+        "bootstrap_samples": 10000
+      },
+      "empirical": {
+        "delta_points": -3.0,
+        "ci_low_points": -10.5,
+        "ci_high_points": 4.5,
+        "bootstrap_samples": 10000
+      }
+    }
+  },
+  {
+    "key": "mistral_gsm8k_base",
+    "run_id": "2c61a84e-c951-4cfb-b893-e80b498886f3",
+    "indices": [
+      9,
+      20,
+      25,
+      30,
+      33,
+      45,
+      46,
+      47,
+      53,
+      58,
+      64,
+      72,
+      77,
+      86,
+      89,
+      99,
+      102,
+      103,
+      104,
+      109,
+      131,
+      132,
+      138,
+      147,
+      153,
+      156,
+      164,
+      178,
+      180,
+      181,
+      188,
+      190,
+      192,
+      203,
+      211,
+      213,
+      215,
+      222,
+      229,
+      232,
+      239,
+      245,
+      249,
+      254,
+      266,
+      271,
+      279,
+      286,
+      292,
+      299,
+      308,
+      317,
+      326,
+      332,
+      344,
+      355,
+      361,
+      367,
+      370,
+      371,
+      381,
+      383,
+      389,
+      392,
+      409,
+      418,
+      422,
+      423,
+      427,
+      449,
+      451,
+      466,
+      468,
+      478,
+      484,
+      487,
+      502,
+      503,
+      511,
+      515,
+      529,
+      535,
+      542,
+      547,
+      551,
+      553,
+      556,
+      572,
+      577,
+      584,
+      590,
+      593,
+      595,
+      603,
+      606,
+      607,
+      610,
+      613,
+      620,
+      623,
+      633,
+      634,
+      645,
+      652,
+      661,
+      667,
+      672,
+      679,
+      690,
+      696,
+      698,
+      702,
+      707,
+      708,
+      728,
+      747,
+      764,
+      766,
+      775,
+      776,
+      784,
+      788,
+      789,
+      795,
+      801,
+      802,
+      807,
+      809,
+      811,
+      813,
+      827,
+      830,
+      836,
+      842,
+      843,
+      858,
+      862,
+      864,
+      887,
+      888,
+      889,
+      901,
+      902,
+      915,
+      925,
+      926,
+      927,
+      931,
+      942,
+      946,
+      947,
+      958,
+      960,
+      979,
+      993,
+      996,
+      1000,
+      1002,
+      1003,
+      1009,
+      1012,
+      1029,
+      1043,
+      1045,
+      1048,
+      1056,
+      1081,
+      1083,
+      1095,
+      1100,
+      1115,
+      1133,
+      1135,
+      1151,
+      1155,
+      1157,
+      1160,
+      1178,
+      1179,
+      1181,
+      1184,
+      1185,
+      1188,
+      1192,
+      1199,
+      1203,
+      1218,
+      1226,
+      1232,
+      1236,
+      1250,
+      1252,
+      1254,
+      1259,
+      1265,
+      1272,
+      1277,
+      1285,
+      1298,
+      1306
+    ],
+    "results": {
+      "task": "decoding",
+      "model_id": "mistralai/Mistral-7B-v0.3",
+      "model_substitution": "exact paper checkpoint Mistral-7B-v0.3 (base); no substitution",
+      "dataset": "gsm8k",
+      "split": "test",
+      "sample_size": 200,
+      "seed": 20261219,
+      "decoding": {
+        "max_new_tokens": 512,
+        "batch_size": 8,
+        "temperature": 1.0,
+        "top_k": 50,
+        "top_p": 0.9,
+        "min_p": 0.1,
+        "top_h_alpha": 0.4,
+        "candidate_set": "top-50 raw logits for entropy-guided strategies",
+        "horizon_convention": "k generated tokens after the candidate token"
+      },
+      "hmm": {
+        "num_states": 32,
+        "em_iterations": 24,
+        "vocab_size": 32768,
+        "pad_token_id": 2,
+        "em_history": [
+          {
+            "iteration": 1,
+            "total_log_likelihood": -293284.5595703125,
+            "mean_log_likelihood_per_token": -6.151489388390891
+          },
+          {
+            "iteration": 2,
+            "total_log_likelihood": -272173.3505859375,
+            "mean_log_likelihood_per_token": -5.708692883065996
+          },
+          {
+            "iteration": 3,
+            "total_log_likelihood": -256413.5322265625,
+            "mean_log_likelihood_per_token": -5.378138981617185
+          },
+          {
+            "iteration": 4,
+            "total_log_likelihood": -239103.564453125,
+            "mean_log_likelihood_per_token": -5.015071511486147
+          },
+          {
+            "iteration": 5,
+            "total_log_likelihood": -232736.1787109375,
+            "mean_log_likelihood_per_token": -4.881518944374384
+          },
+          {
+            "iteration": 6,
+            "total_log_likelihood": -230461.943359375,
+            "mean_log_likelihood_per_token": -4.833818053975187
+          },
+          {
+            "iteration": 7,
+            "total_log_likelihood": -229121.85546875,
+            "mean_log_likelihood_per_token": -4.8057104152683685
+          },
+          {
+            "iteration": 8,
+            "total_log_likelihood": -228274.5791015625,
+            "mean_log_likelihood_per_token": -4.787939239078853
+          },
+          {
+            "iteration": 9,
+            "total_log_likelihood": -227695.314453125,
+            "mean_log_likelihood_per_token": -4.775789467733394
+          },
+          {
+            "iteration": 10,
+            "total_log_likelihood": -227235.81640625,
+            "mean_log_likelihood_per_token": -4.766151737866267
+          },
+          {
+            "iteration": 11,
+            "total_log_likelihood": -226609.05078125,
+            "mean_log_likelihood_per_token": -4.7530056585198315
+          },
+          {
+            "iteration": 12,
+            "total_log_likelihood": -225915.45703125,
+            "mean_log_likelihood_per_token": -4.738457894398767
+          },
+          {
+            "iteration": 13,
+            "total_log_likelihood": -225502.9033203125,
+            "mean_log_likelihood_per_token": -4.729804797288263
+          },
+          {
+            "iteration": 14,
+            "total_log_likelihood": -225270.9287109375,
+            "mean_log_likelihood_per_token": -4.724939251860174
+          },
+          {
+            "iteration": 15,
+            "total_log_likelihood": -225085.1611328125,
+            "mean_log_likelihood_per_token": -4.721042874610661
+          },
+          {
+            "iteration": 16,
+            "total_log_likelihood": -224900.8662109375,
+            "mean_log_likelihood_per_token": -4.717177385551471
+          },
+          {
+            "iteration": 17,
+            "total_log_likelihood": -224754.5322265625,
+            "mean_log_likelihood_per_token": -4.71410810719136
+          },
+          {
+            "iteration": 18,
+            "total_log_likelihood": -224628.45703125,
+            "mean_log_likelihood_per_token": -4.711463746277031
+          },
+          {
+            "iteration": 19,
+            "total_log_likelihood": -224535.4609375,
+            "mean_log_likelihood_per_token": -4.70951320212052
+          },
+          {
+            "iteration": 20,
+            "total_log_likelihood": -224423.7998046875,
+            "mean_log_likelihood_per_token": -4.707171168586268
+          },
+          {
+            "iteration": 21,
+            "total_log_likelihood": -224313.5048828125,
+            "mean_log_likelihood_per_token": -4.7048577906078926
+          },
+          {
+            "iteration": 22,
+            "total_log_likelihood": -224228.650390625,
+            "mean_log_likelihood_per_token": -4.703078012262202
+          },
+          {
+            "iteration": 23,
+            "total_log_likelihood": -224167.57421875,
+            "mean_log_likelihood_per_token": -4.701796971679216
+          },
+          {
+            "iteration": 24,
+            "total_log_likelihood": -224122.431640625,
+            "mean_log_likelihood_per_token": -4.7008501298451035
+          }
+        ]
+      },
+      "corpus": {
+        "num_prompts": 256,
+        "num_sequences": 256,
+        "total_tokens": 47677,
+        "generated_tokens": 24724,
+        "mean_sequence_length": 186.23828125
+      },
+      "strategies": {
+        "none": {
+          "accuracy": 2.0,
+          "correct": 4,
+          "total": 200,
+          "mix_ratio": null,
+          "k": null,
+          "sum_tokens": 33242,
+          "mean_tokens": 166.21,
+          "seconds": 748.6051553430007,
+          "paper_accuracy": 66.0,
+          "wilson_95": [
+            0.7804426416349468,
+            5.0287086905826435
+          ]
+        },
+        "greedy": {
+          "accuracy": 14.5,
+          "correct": 29,
+          "total": 200,
+          "mix_ratio": null,
+          "k": null,
+          "sum_tokens": 79848,
+          "mean_tokens": 399.24,
+          "seconds": 836.0294255519984,
+          "paper_accuracy": null,
+          "wilson_95": [
+            10.289350642004402,
+            20.048667530781522
+          ]
+        },
+        "top_k": {
+          "accuracy": 5.5,
+          "correct": 11,
+          "total": 200,
+          "mix_ratio": null,
+          "k": null,
+          "sum_tokens": 30718,
+          "mean_tokens": 153.59,
+          "seconds": 710.8878359080009,
+          "paper_accuracy": 67.2,
+          "wilson_95": [
+            3.098534170345884,
+            9.57869987723084
+          ]
+        },
+        "top_p": {
+          "accuracy": 5.5,
+          "correct": 11,
+          "total": 200,
+          "mix_ratio": null,
+          "k": null,
+          "sum_tokens": 32406,
+          "mean_tokens": 162.03,
+          "seconds": 755.3813634349972,
+          "paper_accuracy": 66.7,
+          "wilson_95": [
+            3.098534170345884,
+            9.57869987723084
+          ]
+        },
+        "min_p": {
+          "accuracy": 7.0,
+          "correct": 14,
+          "total": 200,
+          "mix_ratio": null,
+          "k": null,
+          "sum_tokens": 37455,
+          "mean_tokens": 187.275,
+          "seconds": 711.0088315730027,
+          "paper_accuracy": 68.6,
+          "wilson_95": [
+            4.215217182834281,
+            11.405480885610647
+          ]
+        },
+        "p_less": {
+          "accuracy": 12.0,
+          "correct": 24,
+          "total": 200,
+          "mix_ratio": null,
+          "k": null,
+          "sum_tokens": 71858,
+          "mean_tokens": 359.29,
+          "seconds": 780.4520183210007,
+          "paper_accuracy": 70.6,
+          "wilson_95": [
+            8.197992706375512,
+            17.234252098296743
+          ]
+        },
+        "top_h": {
+          "accuracy": 13.5,
+          "correct": 27,
+          "total": 200,
+          "mix_ratio": null,
+          "k": null,
+          "sum_tokens": 41818,
+          "mean_tokens": 209.09,
+          "seconds": 2193.5738161639965,
+          "paper_accuracy": 69.7,
+          "wilson_95": [
+            9.446570454787906,
+            18.92913837075255
+          ]
+        },
+        "upper": {
+          "accuracy": 4.0,
+          "correct": 8,
+          "total": 200,
+          "mix_ratio": -0.3,
+          "k": 8,
+          "sum_tokens": 26877,
+          "mean_tokens": 134.385,
+          "seconds": 693.9324050610012,
+          "paper_accuracy": 70.6,
+          "wilson_95": [
+            2.0405632066152304,
+            7.693206820093293
+          ]
+        },
+        "lower": {
+          "accuracy": 4.5,
+          "correct": 9,
+          "total": 200,
+          "mix_ratio": -0.2,
+          "k": 8,
+          "sum_tokens": 29658,
+          "mean_tokens": 148.29,
+          "seconds": 862.6568688659972,
+          "paper_accuracy": 70.0,
+          "wilson_95": [
+            2.3852543001493,
+            8.32967040018196
+          ]
+        },
+        "empirical": {
+          "accuracy": 3.0,
+          "correct": 6,
+          "total": 200,
+          "mix_ratio": -0.3,
+          "k": 8,
+          "sum_tokens": 26194,
+          "mean_tokens": 130.97,
+          "seconds": 940.7616560259994,
+          "paper_accuracy": 68.5,
+          "wilson_95": [
+            1.3820314340111346,
+            6.389429245451924
+          ]
+        }
+      },
+      "timings": {
+        "total_seconds": 9796.841840950998,
+        "corpus_seconds": 378.6664097039975,
+        "hmm_seconds": 122.38798251099797,
+        "strategy_seconds": {
+          "none": 748.6051553430007,
+          "greedy": 836.0294255519984,
+          "top_k": 710.8878359080009,
+          "top_p": 755.3813634349972,
+          "min_p": 711.0088315730027,
+          "p_less": 780.4520183210007,
+          "top_h": 2193.5738161639965,
+          "upper": 693.9324050610012,
+          "lower": 862.6568688659972,
+          "empirical": 940.7616560259994
+        }
+      },
+      "paper_reference_model": "Mistral-7B-v0.3"
+    },
+    "paired_vs_top_k": {
+      "none": {
+        "delta_points": -3.5000000000000004,
+        "ci_low_points": -7.5,
+        "ci_high_points": 0.0,
+        "bootstrap_samples": 10000
+      },
+      "greedy": {
+        "delta_points": 9.0,
+        "ci_low_points": 3.5000000000000004,
+        "ci_high_points": 14.499999999999998,
+        "bootstrap_samples": 10000
+      },
+      "top_p": {
+        "delta_points": 0.0,
+        "ci_low_points": -4.5,
+        "ci_high_points": 4.5,
+        "bootstrap_samples": 10000
+      },
+      "min_p": {
+        "delta_points": 1.5,
+        "ci_low_points": -3.0,
+        "ci_high_points": 6.0,
+        "bootstrap_samples": 10000
+      },
+      "p_less": {
+        "delta_points": 6.5,
+        "ci_low_points": 1.0,
+        "ci_high_points": 12.0,
+        "bootstrap_samples": 10000
+      },
+      "top_h": {
+        "delta_points": 8.0,
+        "ci_low_points": 3.0,
+        "ci_high_points": 13.5,
+        "bootstrap_samples": 10000
+      },
+      "upper": {
+        "delta_points": -1.5,
+        "ci_low_points": -5.0,
+        "ci_high_points": 2.0,
+        "bootstrap_samples": 10000
+      },
+      "lower": {
+        "delta_points": -1.0,
+        "ci_low_points": -5.5,
+        "ci_high_points": 3.0,
+        "bootstrap_samples": 10000
+      },
+      "empirical": {
+        "delta_points": -2.5,
+        "ci_low_points": -6.5,
+        "ci_high_points": 1.0,
+        "bootstrap_samples": 10000
+      }
+    }
+  },
+  {
+    "key": "mistral_csqa_base",
+    "run_id": "e8945888-630d-4efe-90bc-ac2322201d75",
+    "indices": [
+      2,
+      9,
+      20,
+      33,
+      34,
+      42,
+      45,
+      49,
+      51,
+      60,
+      69,
+      75,
+      77,
+      86,
+      87,
+      89,
+      90,
+      98,
+      99,
+      100,
+      103,
+      118,
+      123,
+      145,
+      147,
+      155,
+      156,
+      157,
+      158,
+      166,
+      171,
+      180,
+      190,
+      192,
+      201,
+      203,
+      207,
+      211,
+      215,
+      216,
+      218,
+      222,
+      224,
+      229,
+      231,
+      237,
+      239,
+      243,
+      254,
+      264,
+      271,
+      279,
+      285,
+      288,
+      292,
+      293,
+      310,
+      311,
+      329,
+      352,
+      363,
+      364,
+      369,
+      370,
+      371,
+      372,
+      377,
+      388,
+      391,
+      402,
+      426,
+      435,
+      441,
+      451,
+      452,
+      455,
+      457,
+      461,
+      462,
+      465,
+      466,
+      480,
+      487,
+      509,
+      512,
+      518,
+      519,
+      521,
+      531,
+      553,
+      556,
+      566,
+      572,
+      577,
+      580,
+      584,
+      593,
+      594,
+      599,
+      601,
+      605,
+      607,
+      610,
+      615,
+      625,
+      627,
+      636,
+      644,
+      652,
+      656,
+      658,
+      669,
+      672,
+      673,
+      677,
+      683,
+      690,
+      701,
+      702,
+      721,
+      725,
+      730,
+      734,
+      745,
+      756,
+      759,
+      760,
+      769,
+      784,
+      786,
+      790,
+      792,
+      797,
+      806,
+      809,
+      825,
+      830,
+      833,
+      836,
+      838,
+      843,
+      844,
+      851,
+      853,
+      856,
+      859,
+      866,
+      879,
+      881,
+      887,
+      889,
+      899,
+      902,
+      919,
+      930,
+      932,
+      941,
+      945,
+      947,
+      948,
+      951,
+      954,
+      961,
+      973,
+      988,
+      998,
+      1004,
+      1006,
+      1009,
+      1015,
+      1017,
+      1023,
+      1027,
+      1033,
+      1036,
+      1045,
+      1061,
+      1070,
+      1073,
+      1088,
+      1097,
+      1101,
+      1105,
+      1107,
+      1115,
+      1120,
+      1138,
+      1144,
+      1145,
+      1148,
+      1157,
+      1160,
+      1170,
+      1177,
+      1179,
+      1186,
+      1194,
+      1195,
+      1208,
+      1214
+    ],
+    "results": {
+      "task": "decoding",
+      "model_id": "mistralai/Mistral-7B-v0.3",
+      "model_substitution": "exact paper checkpoint Mistral-7B-v0.3 (base); no substitution",
+      "dataset": "csqa",
+      "split": "validation",
+      "sample_size": 200,
+      "seed": 20261219,
+      "decoding": {
+        "max_new_tokens": 512,
+        "batch_size": 8,
+        "temperature": 1.0,
+        "top_k": 50,
+        "top_p": 0.9,
+        "min_p": 0.1,
+        "top_h_alpha": 0.4,
+        "candidate_set": "top-50 raw logits for entropy-guided strategies",
+        "horizon_convention": "k generated tokens after the candidate token"
+      },
+      "hmm": {
+        "num_states": 32,
+        "em_iterations": 24,
+        "vocab_size": 32768,
+        "pad_token_id": 2,
+        "em_history": [
+          {
+            "iteration": 1,
+            "total_log_likelihood": -360229.783203125,
+            "mean_log_likelihood_per_token": -6.15524884155432
+          },
+          {
+            "iteration": 2,
+            "total_log_likelihood": -334263.259765625,
+            "mean_log_likelihood_per_token": -5.711558672777407
+          },
+          {
+            "iteration": 3,
+            "total_log_likelihood": -316745.994140625,
+            "mean_log_likelihood_per_token": -5.4122410317241645
+          },
+          {
+            "iteration": 4,
+            "total_log_likelihood": -295867.896484375,
+            "mean_log_likelihood_per_token": -5.05549683009321
+          },
+          {
+            "iteration": 5,
+            "total_log_likelihood": -290528.2958984375,
+            "mean_log_likelihood_per_token": -4.964259037291325
+          },
+          {
+            "iteration": 6,
+            "total_log_likelihood": -287683.267578125,
+            "mean_log_likelihood_per_token": -4.9156460183535815
+          },
+          {
+            "iteration": 7,
+            "total_log_likelihood": -284144.3212890625,
+            "mean_log_likelihood_per_token": -4.855176018198731
+          },
+          {
+            "iteration": 8,
+            "total_log_likelihood": -281733.4541015625,
+            "mean_log_likelihood_per_token": -4.813981513593782
+          },
+          {
+            "iteration": 9,
+            "total_log_likelihood": -280918.01953125,
+            "mean_log_likelihood_per_token": -4.800048177350318
+          },
+          {
+            "iteration": 10,
+            "total_log_likelihood": -280260.7041015625,
+            "mean_log_likelihood_per_token": -4.788816623975848
+          },
+          {
+            "iteration": 11,
+            "total_log_likelihood": -279600.2275390625,
+            "mean_log_likelihood_per_token": -4.777531056302756
+          },
+          {
+            "iteration": 12,
+            "total_log_likelihood": -279053.9677734375,
+            "mean_log_likelihood_per_token": -4.768197111841936
+          },
+          {
+            "iteration": 13,
+            "total_log_likelihood": -278714.439453125,
+            "mean_log_likelihood_per_token": -4.762395589042529
+          },
+          {
+            "iteration": 14,
+            "total_log_likelihood": -278437.6943359375,
+            "mean_log_likelihood_per_token": -4.757666843276904
+          },
+          {
+            "iteration": 15,
+            "total_log_likelihood": -278208.4921875,
+            "mean_log_likelihood_per_token": -4.753750464553004
+          },
+          {
+            "iteration": 16,
+            "total_log_likelihood": -277931.427734375,
+            "mean_log_likelihood_per_token": -4.749016262291966
+          },
+          {
+            "iteration": 17,
+            "total_log_likelihood": -277678.6826171875,
+            "mean_log_likelihood_per_token": -4.744697604695296
+          },
+          {
+            "iteration": 18,
+            "total_log_likelihood": -277425.6435546875,
+            "mean_log_likelihood_per_token": -4.740373924453002
+          },
+          {
+            "iteration": 19,
+            "total_log_likelihood": -277233.21875,
+            "mean_log_likelihood_per_token": -4.737085960460666
+          },
+          {
+            "iteration": 20,
+            "total_log_likelihood": -277058.2744140625,
+            "mean_log_likelihood_per_token": -4.73409668536092
+          },
+          {
+            "iteration": 21,
+            "total_log_likelihood": -276927.2646484375,
+            "mean_log_likelihood_per_token": -4.731858120573397
+          },
+          {
+            "iteration": 22,
+            "total_log_likelihood": -276813.08203125,
+            "mean_log_likelihood_per_token": -4.729907081389686
+          },
+          {
+            "iteration": 23,
+            "total_log_likelihood": -276692.916015625,
+            "mean_log_likelihood_per_token": -4.727853803834751
+          },
+          {
+            "iteration": 24,
+            "total_log_likelihood": -276596.890625,
+            "mean_log_likelihood_per_token": -4.726213017309139
+          }
+        ]
+      },
+      "corpus": {
+        "num_prompts": 256,
+        "num_sequences": 256,
+        "total_tokens": 58524,
+        "generated_tokens": 34650,
+        "mean_sequence_length": 228.609375
+      },
+      "strategies": {
+        "none": {
+          "accuracy": 29.0,
+          "correct": 58,
+          "total": 200,
+          "mix_ratio": null,
+          "k": null,
+          "sum_tokens": 48715,
+          "mean_tokens": 243.575,
+          "seconds": 764.2587099209995,
+          "paper_accuracy": 70.1,
+          "wilson_95": [
+            23.154025607067883,
+            35.63747810077731
+          ]
+        },
+        "greedy": {
+          "accuracy": 57.5,
+          "correct": 115,
+          "total": 200,
+          "mix_ratio": null,
+          "k": null,
+          "sum_tokens": 89402,
+          "mean_tokens": 447.01,
+          "seconds": 728.431189734998,
+          "paper_accuracy": null,
+          "wilson_95": [
+            50.570932647854846,
+            64.14638745648614
+          ]
+        },
+        "top_k": {
+          "accuracy": 28.5,
+          "correct": 57,
+          "total": 200,
+          "mix_ratio": null,
+          "k": null,
+          "sum_tokens": 48088,
+          "mean_tokens": 240.44,
+          "seconds": 717.1329194099962,
+          "paper_accuracy": 71.1,
+          "wilson_95": [
+            22.69500300461729,
+            35.11534602960517
+          ]
+        },
+        "top_p": {
+          "accuracy": 22.5,
+          "correct": 45,
+          "total": 200,
+          "mix_ratio": null,
+          "k": null,
+          "sum_tokens": 51561,
+          "mean_tokens": 257.805,
+          "seconds": 906.2201165750012,
+          "paper_accuracy": 70.1,
+          "wilson_95": [
+            17.262369715089125,
+            28.774123235660532
+          ]
+        },
+        "min_p": {
+          "accuracy": 33.0,
+          "correct": 66,
+          "total": 200,
+          "mix_ratio": null,
+          "k": null,
+          "sum_tokens": 52739,
+          "mean_tokens": 263.695,
+          "seconds": 1100.6948894029993,
+          "paper_accuracy": 70.4,
+          "wilson_95": [
+            26.857425870603958,
+            39.78331522622312
+          ]
+        },
+        "p_less": {
+          "accuracy": 53.0,
+          "correct": 106,
+          "total": 200,
+          "mix_ratio": null,
+          "k": null,
+          "sum_tokens": 81134,
+          "mean_tokens": 405.67,
+          "seconds": 938.4640387949985,
+          "paper_accuracy": 70.4,
+          "wilson_95": [
+            46.09168291500183,
+            59.79524512673458
+          ]
+        },
+        "top_h": {
+          "accuracy": 43.5,
+          "correct": 87,
+          "total": 200,
+          "mix_ratio": null,
+          "k": null,
+          "sum_tokens": 63497,
+          "mean_tokens": 317.485,
+          "seconds": 1692.436439930003,
+          "paper_accuracy": 70.4,
+          "wilson_95": [
+            36.815725502699074,
+            50.4292637402054
+          ]
+        },
+        "upper": {
+          "accuracy": 26.0,
+          "correct": 52,
+          "total": 200,
+          "mix_ratio": 0.1,
+          "k": 4,
+          "sum_tokens": 44749,
+          "mean_tokens": 223.745,
+          "seconds": 576.279450131995,
+          "paper_accuracy": 70.1,
+          "wilson_95": [
+            20.413830063574686,
+            32.49074560253412
+          ]
+        },
+        "lower": {
+          "accuracy": 23.5,
+          "correct": 47,
+          "total": 200,
+          "mix_ratio": 0.3,
+          "k": 4,
+          "sum_tokens": 44871,
+          "mean_tokens": 224.355,
+          "seconds": 751.986382203002,
+          "paper_accuracy": 70.6,
+          "wilson_95": [
+            18.15743341523259,
+            29.841368882762538
+          ]
+        },
+        "empirical": {
+          "accuracy": 28.0,
+          "correct": 56,
+          "total": 200,
+          "mix_ratio": 0.2,
+          "k": 4,
+          "sum_tokens": 46006,
+          "mean_tokens": 230.03,
+          "seconds": 825.716294140002,
+          "paper_accuracy": 71.4,
+          "wilson_95": [
+            22.236889773949027,
+            34.592304586650705
+          ]
+        }
+      },
+      "timings": {
+        "total_seconds": 10412.754235616998,
+        "corpus_seconds": 420.91202223599976,
+        "hmm_seconds": 985.962587449998,
+        "strategy_seconds": {
+          "none": 764.2587099209995,
+          "greedy": 728.431189734998,
+          "top_k": 717.1329194099962,
+          "top_p": 906.2201165750012,
+          "min_p": 1100.6948894029993,
+          "p_less": 938.4640387949985,
+          "top_h": 1692.436439930003,
+          "upper": 576.279450131995,
+          "lower": 751.986382203002,
+          "empirical": 825.716294140002
+        }
+      },
+      "paper_reference_model": "Mistral-7B-v0.3"
+    },
+    "paired_vs_top_k": {
+      "none": {
+        "delta_points": 0.5,
+        "ci_low_points": -7.5,
+        "ci_high_points": 8.5,
+        "bootstrap_samples": 10000
+      },
+      "greedy": {
+        "delta_points": 28.999999999999996,
+        "ci_low_points": 20.5,
+        "ci_high_points": 37.0,
+        "bootstrap_samples": 10000
+      },
+      "top_p": {
+        "delta_points": -6.0,
+        "ci_low_points": -14.000000000000002,
+        "ci_high_points": 2.0,
+        "bootstrap_samples": 10000
+      },
+      "min_p": {
+        "delta_points": 4.5,
+        "ci_low_points": -4.0,
+        "ci_high_points": 13.0,
+        "bootstrap_samples": 10000
+      },
+      "p_less": {
+        "delta_points": 24.5,
+        "ci_low_points": 16.5,
+        "ci_high_points": 33.0,
+        "bootstrap_samples": 10000
+      },
+      "top_h": {
+        "delta_points": 15.0,
+        "ci_low_points": 6.0,
+        "ci_high_points": 24.0,
+        "bootstrap_samples": 10000
+      },
+      "upper": {
+        "delta_points": -2.5,
+        "ci_low_points": -11.0,
+        "ci_high_points": 6.0,
+        "bootstrap_samples": 10000
+      },
+      "lower": {
+        "delta_points": -5.0,
+        "ci_low_points": -13.5,
+        "ci_high_points": 4.0,
+        "bootstrap_samples": 10000
+      },
+      "empirical": {
+        "delta_points": -0.5,
+        "ci_low_points": -9.0,
+        "ci_high_points": 7.5,
+        "bootstrap_samples": 10000
+      }
+    }
+  },
+  {
+    "key": "llama_gsm8k",
+    "run_id": "0bef56b6-1055-488a-80e5-15708c5fc3d3",
+    "indices": [
+      9,
+      20,
+      25,
+      30,
+      33,
+      45,
+      46,
+      47,
+      53,
+      58,
+      64,
+      72,
+      77,
+      86,
+      89,
+      99,
+      102,
+      103,
+      104,
+      109,
+      131,
+      132,
+      138,
+      147,
+      153,
+      156,
+      164,
+      178,
+      180,
+      181,
+      188,
+      190,
+      192,
+      203,
+      211,
+      213,
+      215,
+      222,
+      229,
+      232,
+      239,
+      245,
+      249,
+      254,
+      266,
+      271,
+      279,
+      286,
+      292,
+      299,
+      308,
+      317,
+      326,
+      332,
+      344,
+      355,
+      361,
+      367,
+      370,
+      371,
+      381,
+      383,
+      389,
+      392,
+      409,
+      418,
+      422,
+      423,
+      427,
+      449,
+      451,
+      466,
+      468,
+      478,
+      484,
+      487,
+      502,
+      503,
+      511,
+      515,
+      529,
+      535,
+      542,
+      547,
+      551,
+      553,
+      556,
+      572,
+      577,
+      584,
+      590,
+      593,
+      595,
+      603,
+      606,
+      607,
+      610,
+      613,
+      620,
+      623,
+      633,
+      634,
+      645,
+      652,
+      661,
+      667,
+      672,
+      679,
+      690,
+      696,
+      698,
+      702,
+      707,
+      708,
+      728,
+      747,
+      764,
+      766,
+      775,
+      776,
+      784,
+      788,
+      789,
+      795,
+      801,
+      802,
+      807,
+      809,
+      811,
+      813,
+      827,
+      830,
+      836,
+      842,
+      843,
+      858,
+      862,
+      864,
+      887,
+      888,
+      889,
+      901,
+      902,
+      915,
+      925,
+      926,
+      927,
+      931,
+      942,
+      946,
+      947,
+      958,
+      960,
+      979,
+      993,
+      996,
+      1000,
+      1002,
+      1003,
+      1009,
+      1012,
+      1029,
+      1043,
+      1045,
+      1048,
+      1056,
+      1081,
+      1083,
+      1095,
+      1100,
+      1115,
+      1133,
+      1135,
+      1151,
+      1155,
+      1157,
+      1160,
+      1178,
+      1179,
+      1181,
+      1184,
+      1185,
+      1188,
+      1192,
+      1199,
+      1203,
+      1218,
+      1226,
+      1232,
+      1236,
+      1250,
+      1252,
+      1254,
+      1259,
+      1265,
+      1272,
+      1277,
+      1285,
+      1298,
+      1306
+    ],
+    "results": {
+      "task": "decoding",
+      "model_id": "meta-llama/Llama-3.1-8B",
+      "model_substitution": "exact paper checkpoint Llama3.1-8B; no substitution",
+      "dataset": "gsm8k",
+      "split": "test",
+      "sample_size": 200,
+      "seed": 20261219,
+      "decoding": {
+        "max_new_tokens": 512,
+        "batch_size": 8,
+        "temperature": 1.0,
+        "top_k": 50,
+        "top_p": 0.9,
+        "min_p": 0.1,
+        "top_h_alpha": 0.4,
+        "candidate_set": "top-50 raw logits for entropy-guided strategies",
+        "horizon_convention": "k generated tokens after the candidate token"
+      },
+      "hmm": {
+        "num_states": 32,
+        "em_iterations": 24,
+        "vocab_size": 128256,
+        "pad_token_id": 128001,
+        "em_history": [
+          {
+            "iteration": 1,
+            "total_log_likelihood": -279349.39453125,
+            "mean_log_likelihood_per_token": -6.468217896898444
+          },
+          {
+            "iteration": 2,
+            "total_log_likelihood": -262599.1337890625,
+            "mean_log_likelihood_per_token": -6.080372644925963
+          },
+          {
+            "iteration": 3,
+            "total_log_likelihood": -249739.5,
+            "mean_log_likelihood_per_token": -5.782613225896082
+          },
+          {
+            "iteration": 4,
+            "total_log_likelihood": -228552.8251953125,
+            "mean_log_likelihood_per_token": -5.292044669707153
+          },
+          {
+            "iteration": 5,
+            "total_log_likelihood": -218277.953125,
+            "mean_log_likelihood_per_token": -5.054134322612763
+          },
+          {
+            "iteration": 6,
+            "total_log_likelihood": -216438.078125,
+            "mean_log_likelihood_per_token": -5.011532789779569
+          },
+          {
+            "iteration": 7,
+            "total_log_likelihood": -215928.474609375,
+            "mean_log_likelihood_per_token": -4.99973313442102
+          },
+          {
+            "iteration": 8,
+            "total_log_likelihood": -215669.6220703125,
+            "mean_log_likelihood_per_token": -4.9937395126033275
+          },
+          {
+            "iteration": 9,
+            "total_log_likelihood": -215533.9453125,
+            "mean_log_likelihood_per_token": -4.990597974263684
+          },
+          {
+            "iteration": 10,
+            "total_log_likelihood": -215425.470703125,
+            "mean_log_likelihood_per_token": -4.988086290245555
+          },
+          {
+            "iteration": 11,
+            "total_log_likelihood": -215347.158203125,
+            "mean_log_likelihood_per_token": -4.9862729972011905
+          },
+          {
+            "iteration": 12,
+            "total_log_likelihood": -215299.2236328125,
+            "mean_log_likelihood_per_token": -4.9851630923592785
+          },
+          {
+            "iteration": 13,
+            "total_log_likelihood": -215271.18359375,
+            "mean_log_likelihood_per_token": -4.984513837032278
+          },
+          {
+            "iteration": 14,
+            "total_log_likelihood": -215240.662109375,
+            "mean_log_likelihood_per_token": -4.9838071248813325
+          },
+          {
+            "iteration": 15,
+            "total_log_likelihood": -215205.8779296875,
+            "mean_log_likelihood_per_token": -4.983001711810862
+          },
+          {
+            "iteration": 16,
+            "total_log_likelihood": -215173.0888671875,
+            "mean_log_likelihood_per_token": -4.98224249484087
+          },
+          {
+            "iteration": 17,
+            "total_log_likelihood": -215120.751953125,
+            "mean_log_likelihood_per_token": -4.981030655578517
+          },
+          {
+            "iteration": 18,
+            "total_log_likelihood": -215074.5732421875,
+            "mean_log_likelihood_per_token": -4.97996140692293
+          },
+          {
+            "iteration": 19,
+            "total_log_likelihood": -215034.69921875,
+            "mean_log_likelihood_per_token": -4.979038140658285
+          },
+          {
+            "iteration": 20,
+            "total_log_likelihood": -215006.794921875,
+            "mean_log_likelihood_per_token": -4.97839202838462
+          },
+          {
+            "iteration": 21,
+            "total_log_likelihood": -214972.67578125,
+            "mean_log_likelihood_per_token": -4.97760201401431
+          },
+          {
+            "iteration": 22,
+            "total_log_likelihood": -214933.4921875,
+            "mean_log_likelihood_per_token": -4.976694734359081
+          },
+          {
+            "iteration": 23,
+            "total_log_likelihood": -214883.275390625,
+            "mean_log_likelihood_per_token": -4.975531985519704
+          },
+          {
+            "iteration": 24,
+            "total_log_likelihood": -214817.62890625,
+            "mean_log_likelihood_per_token": -4.974011968747106
+          }
+        ]
+      },
+      "corpus": {
+        "num_prompts": 256,
+        "num_sequences": 256,
+        "total_tokens": 43188,
+        "generated_tokens": 22797,
+        "mean_sequence_length": 168.703125
+      },
+      "strategies": {
+        "none": {
+          "accuracy": 8.0,
+          "correct": 16,
+          "total": 200,
+          "mix_ratio": null,
+          "k": null,
+          "sum_tokens": 27575,
+          "mean_tokens": 137.875,
+          "seconds": 926.3033691840028,
+          "paper_accuracy": 85.6,
+          "wilson_95": [
+            4.984058588975997,
+            12.598948826714395
+          ]
+        },
+        "greedy": {
+          "accuracy": 24.0,
+          "correct": 48,
+          "total": 200,
+          "mix_ratio": null,
+          "k": null,
+          "sum_tokens": 14026,
+          "mean_tokens": 70.13,
+          "seconds": 685.5811703250001,
+          "paper_accuracy": null,
+          "wilson_95": [
+            18.606615992413687,
+            30.373340979204166
+          ]
+        },
+        "top_k": {
+          "accuracy": 6.0,
+          "correct": 12,
+          "total": 200,
+          "mix_ratio": null,
+          "k": null,
+          "sum_tokens": 31088,
+          "mean_tokens": 155.44,
+          "seconds": 709.3890145550031,
+          "paper_accuracy": 85.1,
+          "wilson_95": [
+            3.465219425433187,
+            10.193169295766271
+          ]
+        },
+        "top_p": {
+          "accuracy": 10.5,
+          "correct": 21,
+          "total": 200,
+          "mix_ratio": null,
+          "k": null,
+          "sum_tokens": 27026,
+          "mean_tokens": 135.13,
+          "seconds": 410.601153384996,
+          "paper_accuracy": 86.7,
+          "wilson_95": [
+            6.970748792681017,
+            15.51803199112304
+          ]
+        },
+        "min_p": {
+          "accuracy": 15.0,
+          "correct": 30,
+          "total": 200,
+          "mix_ratio": null,
+          "k": null,
+          "sum_tokens": 20563,
+          "mean_tokens": 102.815,
+          "seconds": 492.7525428279987,
+          "paper_accuracy": 87.8,
+          "wilson_95": [
+            10.713593562241995,
+            20.60557928416666
+          ]
+        },
+        "p_less": {
+          "accuracy": 25.0,
+          "correct": 50,
+          "total": 200,
+          "mix_ratio": null,
+          "k": null,
+          "sum_tokens": 20231,
+          "mean_tokens": 101.155,
+          "seconds": 489.08226218300115,
+          "paper_accuracy": 87.6,
+          "wilson_95": [
+            19.5081680068175,
+            31.434098312045833
+          ]
+        },
+        "top_h": {
+          "accuracy": 16.0,
+          "correct": 32,
+          "total": 200,
+          "mix_ratio": null,
+          "k": null,
+          "sum_tokens": 16270,
+          "mean_tokens": 81.35,
+          "seconds": 1090.0938997929989,
+          "paper_accuracy": 87.7,
+          "wilson_95": [
+            11.56741203158702,
+            21.714070162067106
+          ]
+        },
+        "upper": {
+          "accuracy": 5.5,
+          "correct": 11,
+          "total": 200,
+          "mix_ratio": -0.05,
+          "k": 4,
+          "sum_tokens": 29471,
+          "mean_tokens": 147.355,
+          "seconds": 756.3987399770049,
+          "paper_accuracy": 85.4,
+          "wilson_95": [
+            3.098534170345884,
+            9.57869987723084
+          ]
+        },
+        "lower": {
+          "accuracy": 7.5,
+          "correct": 15,
+          "total": 200,
+          "mix_ratio": -0.1,
+          "k": 8,
+          "sum_tokens": 28266,
+          "mean_tokens": 141.33,
+          "seconds": 603.8774682709991,
+          "paper_accuracy": 85.4,
+          "wilson_95": [
+            4.5974917184382,
+            12.004361023629457
+          ]
+        },
+        "empirical": {
+          "accuracy": 6.5,
+          "correct": 13,
+          "total": 200,
+          "mix_ratio": -0.1,
+          "k": 8,
+          "sum_tokens": 26846,
+          "mean_tokens": 134.23,
+          "seconds": 232.00427988699812,
+          "paper_accuracy": 85.6,
+          "wilson_95": [
+            3.837635464915299,
+            10.801907929906896
+          ]
+        }
+      },
+      "timings": {
+        "total_seconds": 8035.340803599996,
+        "corpus_seconds": 351.1983091489965,
+        "hmm_seconds": 1253.7957949139964,
+        "strategy_seconds": {
+          "none": 926.3033691840028,
+          "greedy": 685.5811703250001,
+          "top_k": 709.3890145550031,
+          "top_p": 410.601153384996,
+          "min_p": 492.7525428279987,
+          "p_less": 489.08226218300115,
+          "top_h": 1090.0938997929989,
+          "upper": 756.3987399770049,
+          "lower": 603.8774682709991,
+          "empirical": 232.00427988699812
+        }
+      },
+      "paper_reference_model": "Llama3.1-8B"
+    },
+    "paired_vs_top_k": {
+      "none": {
+        "delta_points": 2.0,
+        "ci_low_points": -3.0,
+        "ci_high_points": 7.000000000000001,
+        "bootstrap_samples": 10000
+      },
+      "greedy": {
+        "delta_points": 18.0,
+        "ci_low_points": 11.5,
+        "ci_high_points": 24.5,
+        "bootstrap_samples": 10000
+      },
+      "top_p": {
+        "delta_points": 4.5,
+        "ci_low_points": -0.5,
+        "ci_high_points": 9.512499999999818,
+        "bootstrap_samples": 10000
+      },
+      "min_p": {
+        "delta_points": 9.0,
+        "ci_low_points": 3.0,
+        "ci_high_points": 14.499999999999998,
+        "bootstrap_samples": 10000
+      },
+      "p_less": {
+        "delta_points": 19.0,
+        "ci_low_points": 12.5,
+        "ci_high_points": 25.5,
+        "bootstrap_samples": 10000
+      },
+      "top_h": {
+        "delta_points": 10.0,
+        "ci_low_points": 4.0,
+        "ci_high_points": 16.0,
+        "bootstrap_samples": 10000
+      },
+      "upper": {
+        "delta_points": -0.5,
+        "ci_low_points": -4.5,
+        "ci_high_points": 4.0,
+        "bootstrap_samples": 10000
+      },
+      "lower": {
+        "delta_points": 1.5,
+        "ci_low_points": -3.0,
+        "ci_high_points": 6.0,
+        "bootstrap_samples": 10000
+      },
+      "empirical": {
+        "delta_points": 0.5,
+        "ci_low_points": -4.0,
+        "ci_high_points": 5.0,
+        "bootstrap_samples": 10000
+      }
+    }
+  },
+  {
+    "key": "llama_csqa",
+    "run_id": "c0197bcb-9dec-4ddd-90fd-97f93bd60313",
+    "indices": [
+      2,
+      9,
+      20,
+      33,
+      34,
+      42,
+      45,
+      49,
+      51,
+      60,
+      69,
+      75,
+      77,
+      86,
+      87,
+      89,
+      90,
+      98,
+      99,
+      100,
+      103,
+      118,
+      123,
+      145,
+      147,
+      155,
+      156,
+      157,
+      158,
+      166,
+      171,
+      180,
+      190,
+      192,
+      201,
+      203,
+      207,
+      211,
+      215,
+      216,
+      218,
+      222,
+      224,
+      229,
+      231,
+      237,
+      239,
+      243,
+      254,
+      264,
+      271,
+      279,
+      285,
+      288,
+      292,
+      293,
+      310,
+      311,
+      329,
+      352,
+      363,
+      364,
+      369,
+      370,
+      371,
+      372,
+      377,
+      388,
+      391,
+      402,
+      426,
+      435,
+      441,
+      451,
+      452,
+      455,
+      457,
+      461,
+      462,
+      465,
+      466,
+      480,
+      487,
+      509,
+      512,
+      518,
+      519,
+      521,
+      531,
+      553,
+      556,
+      566,
+      572,
+      577,
+      580,
+      584,
+      593,
+      594,
+      599,
+      601,
+      605,
+      607,
+      610,
+      615,
+      625,
+      627,
+      636,
+      644,
+      652,
+      656,
+      658,
+      669,
+      672,
+      673,
+      677,
+      683,
+      690,
+      701,
+      702,
+      721,
+      725,
+      730,
+      734,
+      745,
+      756,
+      759,
+      760,
+      769,
+      784,
+      786,
+      790,
+      792,
+      797,
+      806,
+      809,
+      825,
+      830,
+      833,
+      836,
+      838,
+      843,
+      844,
+      851,
+      853,
+      856,
+      859,
+      866,
+      879,
+      881,
+      887,
+      889,
+      899,
+      902,
+      919,
+      930,
+      932,
+      941,
+      945,
+      947,
+      948,
+      951,
+      954,
+      961,
+      973,
+      988,
+      998,
+      1004,
+      1006,
+      1009,
+      1015,
+      1017,
+      1023,
+      1027,
+      1033,
+      1036,
+      1045,
+      1061,
+      1070,
+      1073,
+      1088,
+      1097,
+      1101,
+      1105,
+      1107,
+      1115,
+      1120,
+      1138,
+      1144,
+      1145,
+      1148,
+      1157,
+      1160,
+      1170,
+      1177,
+      1179,
+      1186,
+      1194,
+      1195,
+      1208,
+      1214
+    ],
+    "results": {
+      "task": "decoding",
+      "model_id": "meta-llama/Llama-3.1-8B",
+      "model_substitution": "exact paper checkpoint Llama3.1-8B; no substitution",
+      "dataset": "csqa",
+      "split": "validation",
+      "sample_size": 200,
+      "seed": 20261219,
+      "decoding": {
+        "max_new_tokens": 512,
+        "batch_size": 8,
+        "temperature": 1.0,
+        "top_k": 50,
+        "top_p": 0.9,
+        "min_p": 0.1,
+        "top_h_alpha": 0.4,
+        "candidate_set": "top-50 raw logits for entropy-guided strategies",
+        "horizon_convention": "k generated tokens after the candidate token"
+      },
+      "hmm": {
+        "num_states": 32,
+        "em_iterations": 24,
+        "vocab_size": 128256,
+        "pad_token_id": 128001,
+        "em_history": [
+          {
+            "iteration": 1,
+            "total_log_likelihood": -202586.994140625,
+            "mean_log_likelihood_per_token": -5.931748137517202
+          },
+          {
+            "iteration": 2,
+            "total_log_likelihood": -189166.7890625,
+            "mean_log_likelihood_per_token": -5.538804469958715
+          },
+          {
+            "iteration": 3,
+            "total_log_likelihood": -180448.052734375,
+            "mean_log_likelihood_per_token": -5.283519829425673
+          },
+          {
+            "iteration": 4,
+            "total_log_likelihood": -165222.63525390625,
+            "mean_log_likelihood_per_token": -4.8377195342695005
+          },
+          {
+            "iteration": 5,
+            "total_log_likelihood": -155103.65771484375,
+            "mean_log_likelihood_per_token": -4.541435824520357
+          },
+          {
+            "iteration": 6,
+            "total_log_likelihood": -149832.61376953125,
+            "mean_log_likelihood_per_token": -4.387099633107816
+          },
+          {
+            "iteration": 7,
+            "total_log_likelihood": -148646.1181640625,
+            "mean_log_likelihood_per_token": -4.352359036221196
+          },
+          {
+            "iteration": 8,
+            "total_log_likelihood": -148102.50390625,
+            "mean_log_likelihood_per_token": -4.336442008205721
+          },
+          {
+            "iteration": 9,
+            "total_log_likelihood": -147714.99072265625,
+            "mean_log_likelihood_per_token": -4.325095620374674
+          },
+          {
+            "iteration": 10,
+            "total_log_likelihood": -147356.6728515625,
+            "mean_log_likelihood_per_token": -4.314604071430401
+          },
+          {
+            "iteration": 11,
+            "total_log_likelihood": -147095.91748046875,
+            "mean_log_likelihood_per_token": -4.306969152943189
+          },
+          {
+            "iteration": 12,
+            "total_log_likelihood": -146869.98388671875,
+            "mean_log_likelihood_per_token": -4.300353816259736
+          },
+          {
+            "iteration": 13,
+            "total_log_likelihood": -146708.47509765625,
+            "mean_log_likelihood_per_token": -4.295624838159349
+          },
+          {
+            "iteration": 14,
+            "total_log_likelihood": -146514.9501953125,
+            "mean_log_likelihood_per_token": -4.289958428112098
+          },
+          {
+            "iteration": 15,
+            "total_log_likelihood": -146273.99755859375,
+            "mean_log_likelihood_per_token": -4.282903333780158
+          },
+          {
+            "iteration": 16,
+            "total_log_likelihood": -145985.07373046875,
+            "mean_log_likelihood_per_token": -4.274443642739108
+          },
+          {
+            "iteration": 17,
+            "total_log_likelihood": -145711.25927734375,
+            "mean_log_likelihood_per_token": -4.266426354268842
+          },
+          {
+            "iteration": 18,
+            "total_log_likelihood": -145524.2041015625,
+            "mean_log_likelihood_per_token": -4.260949377845651
+          },
+          {
+            "iteration": 19,
+            "total_log_likelihood": -145352.76318359375,
+            "mean_log_likelihood_per_token": -4.255929586964359
+          },
+          {
+            "iteration": 20,
+            "total_log_likelihood": -145243.80810546875,
+            "mean_log_likelihood_per_token": -4.2527393817664265
+          },
+          {
+            "iteration": 21,
+            "total_log_likelihood": -145159.24365234375,
+            "mean_log_likelihood_per_token": -4.250263334182758
+          },
+          {
+            "iteration": 22,
+            "total_log_likelihood": -145095.626953125,
+            "mean_log_likelihood_per_token": -4.248400636931602
+          },
+          {
+            "iteration": 23,
+            "total_log_likelihood": -145035.31689453125,
+            "mean_log_likelihood_per_token": -4.246634758133436
+          },
+          {
+            "iteration": 24,
+            "total_log_likelihood": -144979.01953125,
+            "mean_log_likelihood_per_token": -4.2449863710728195
+          }
+        ]
+      },
+      "corpus": {
+        "num_prompts": 256,
+        "num_sequences": 256,
+        "total_tokens": 34153,
+        "generated_tokens": 12513,
+        "mean_sequence_length": 133.41015625
+      },
+      "strategies": {
+        "none": {
+          "accuracy": 30.5,
+          "correct": 61,
+          "total": 200,
+          "mix_ratio": null,
+          "k": null,
+          "sum_tokens": 18362,
+          "mean_tokens": 91.81,
+          "seconds": 508.0765291849966,
+          "paper_accuracy": 75.4,
+          "wilson_95": [
+            24.536415630735036,
+            37.198552097978364
+          ]
+        },
+        "greedy": {
+          "accuracy": 69.5,
+          "correct": 139,
+          "total": 200,
+          "mix_ratio": null,
+          "k": null,
+          "sum_tokens": 1062,
+          "mean_tokens": 5.31,
+          "seconds": 20.763253529003123,
+          "paper_accuracy": null,
+          "wilson_95": [
+            62.801447902021636,
+            75.46358436926496
+          ]
+        },
+        "top_k": {
+          "accuracy": 29.5,
+          "correct": 59,
+          "total": 200,
+          "mix_ratio": null,
+          "k": null,
+          "sum_tokens": 17142,
+          "mean_tokens": 85.71,
+          "seconds": 479.4502408660046,
+          "paper_accuracy": 75.4,
+          "wilson_95": [
+            23.613943856849147,
+            36.15871452461877
+          ]
+        },
+        "top_p": {
+          "accuracy": 30.0,
+          "correct": 60,
+          "total": 200,
+          "mix_ratio": null,
+          "k": null,
+          "sum_tokens": 14986,
+          "mean_tokens": 74.93,
+          "seconds": 328.85694196799886,
+          "paper_accuracy": 77.0,
+          "wilson_95": [
+            24.074744682371403,
+            36.679068372719264
+          ]
+        },
+        "min_p": {
+          "accuracy": 45.5,
+          "correct": 91,
+          "total": 200,
+          "mix_ratio": null,
+          "k": null,
+          "sum_tokens": 7402,
+          "mean_tokens": 37.01,
+          "seconds": 248.95176342199557,
+          "paper_accuracy": 75.9,
+          "wilson_95": [
+            38.7482193098835,
+            52.4213886275119
+          ]
+        },
+        "p_less": {
+          "accuracy": 68.5,
+          "correct": 137,
+          "total": 200,
+          "mix_ratio": null,
+          "k": null,
+          "sum_tokens": 2123,
+          "mean_tokens": 10.615,
+          "seconds": 66.65794068300602,
+          "paper_accuracy": 77.6,
+          "wilson_95": [
+            61.765043914269654,
+            74.5376790097715
+          ]
+        },
+        "top_h": {
+          "accuracy": 52.0,
+          "correct": 104,
+          "total": 200,
+          "mix_ratio": null,
+          "k": null,
+          "sum_tokens": 2091,
+          "mean_tokens": 10.455,
+          "seconds": 182.23400311599835,
+          "paper_accuracy": 77.3,
+          "wilson_95": [
+            45.10378507281424,
+            58.820833621676705
+          ]
+        },
+        "upper": {
+          "accuracy": 32.5,
+          "correct": 65,
+          "total": 200,
+          "mix_ratio": 0.1,
+          "k": 8,
+          "sum_tokens": 20610,
+          "mean_tokens": 103.05,
+          "seconds": 570.5247177349956,
+          "paper_accuracy": 76.3,
+          "wilson_95": [
+            26.39157153923429,
+            39.26801488397004
+          ]
+        },
+        "lower": {
+          "accuracy": 27.0,
+          "correct": 54,
+          "total": 200,
+          "mix_ratio": -0.1,
+          "k": 4,
+          "sum_tokens": 10678,
+          "mean_tokens": 53.39,
+          "seconds": 388.6004126600019,
+          "paper_accuracy": 74.6,
+          "wilson_95": [
+            21.323449814685848,
+            33.543435198668426
+          ]
+        },
+        "empirical": {
+          "accuracy": 29.0,
+          "correct": 58,
+          "total": 200,
+          "mix_ratio": 0.05,
+          "k": 8,
+          "sum_tokens": 17196,
+          "mean_tokens": 85.98,
+          "seconds": 548.1658619829977,
+          "paper_accuracy": 75.3,
+          "wilson_95": [
+            23.154025607067883,
+            35.63747810077731
+          ]
+        }
+      },
+      "timings": {
+        "total_seconds": 4553.094277427001,
+        "corpus_seconds": 461.0820090259949,
+        "hmm_seconds": 744.040876686995,
+        "strategy_seconds": {
+          "none": 508.0765291849966,
+          "greedy": 20.763253529003123,
+          "top_k": 479.4502408660046,
+          "top_p": 328.85694196799886,
+          "min_p": 248.95176342199557,
+          "p_less": 66.65794068300602,
+          "top_h": 182.23400311599835,
+          "upper": 570.5247177349956,
+          "lower": 388.6004126600019,
+          "empirical": 548.1658619829977
+        }
+      },
+      "paper_reference_model": "Llama3.1-8B"
+    },
+    "paired_vs_top_k": {
+      "none": {
+        "delta_points": 1.0,
+        "ci_low_points": -7.000000000000001,
+        "ci_high_points": 8.5,
+        "bootstrap_samples": 10000
+      },
+      "greedy": {
+        "delta_points": 40.0,
+        "ci_low_points": 32.0,
+        "ci_high_points": 48.0,
+        "bootstrap_samples": 10000
+      },
+      "top_p": {
+        "delta_points": 0.5,
+        "ci_low_points": -8.5,
+        "ci_high_points": 9.5,
+        "bootstrap_samples": 10000
+      },
+      "min_p": {
+        "delta_points": 16.0,
+        "ci_low_points": 8.0,
+        "ci_high_points": 24.5,
+        "bootstrap_samples": 10000
+      },
+      "p_less": {
+        "delta_points": 39.0,
+        "ci_low_points": 31.5,
+        "ci_high_points": 46.5,
+        "bootstrap_samples": 10000
+      },
+      "top_h": {
+        "delta_points": 22.5,
+        "ci_low_points": 13.987500000000013,
+        "ci_high_points": 31.0,
+        "bootstrap_samples": 10000
+      },
+      "upper": {
+        "delta_points": 3.0,
+        "ci_low_points": -6.0,
+        "ci_high_points": 12.0,
+        "bootstrap_samples": 10000
+      },
+      "lower": {
+        "delta_points": -2.5,
+        "ci_low_points": -10.0,
+        "ci_high_points": 5.0,
+        "bootstrap_samples": 10000
+      },
+      "empirical": {
+        "delta_points": -0.5,
+        "ci_low_points": -8.5,
+        "ci_high_points": 7.5,
+        "bootstrap_samples": 10000
+      }
+    }
   }
 ]
