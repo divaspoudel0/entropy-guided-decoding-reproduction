@@ -1,0 +1,569 @@
+{
+  "task": "correlation",
+  "model_id": "Qwen/Qwen2.5-7B-Instruct",
+  "model_substitution": "Qwen2.5-7B-Instruct substituted for paper label Qwen2.5-7B",
+  "dataset": "gsm8k",
+  "split": "test",
+  "seed": 20261219,
+  "design": {
+    "num_prefixes": 32,
+    "num_candidates": 50,
+    "horizon_after_candidate": 8,
+    "mc_samples_per_candidate": 8,
+    "total_points": 1600,
+    "llm_entropy_estimator": "mean over Monte-Carlo trajectories of negative log joint probability of horizon tokens",
+    "hmm_signal": "future entropy bounds after conditioning on candidate token"
+  },
+  "corpus": {
+    "num_prompts": 256,
+    "num_sequences": 256,
+    "total_tokens": 74996,
+    "generated_tokens": 46544,
+    "mean_sequence_length": 292.953125
+  },
+  "hmm": {
+    "num_states": 32,
+    "em_iterations": 24,
+    "vocab_size": 152064,
+    "em_history": [
+      {
+        "iteration": 1,
+        "total_log_likelihood": -455808.39453125,
+        "mean_log_likelihood_per_token": -6.077769408118433
+      },
+      {
+        "iteration": 2,
+        "total_log_likelihood": -428048.66796875,
+        "mean_log_likelihood_per_token": -5.707619979315563
+      },
+      {
+        "iteration": 3,
+        "total_log_likelihood": -416154.697265625,
+        "mean_log_likelihood_per_token": -5.54902524488806
+      },
+      {
+        "iteration": 4,
+        "total_log_likelihood": -383623.83984375,
+        "mean_log_likelihood_per_token": -5.115257344975065
+      },
+      {
+        "iteration": 5,
+        "total_log_likelihood": -355583.095703125,
+        "mean_log_likelihood_per_token": -4.741360815285149
+      },
+      {
+        "iteration": 6,
+        "total_log_likelihood": -348241.609375,
+        "mean_log_likelihood_per_token": -4.643469110019201
+      },
+      {
+        "iteration": 7,
+        "total_log_likelihood": -345622.0,
+        "mean_log_likelihood_per_token": -4.608539122086511
+      },
+      {
+        "iteration": 8,
+        "total_log_likelihood": -344508.34765625,
+        "mean_log_likelihood_per_token": -4.593689632197051
+      },
+      {
+        "iteration": 9,
+        "total_log_likelihood": -343698.189453125,
+        "mean_log_likelihood_per_token": -4.582886946678823
+      },
+      {
+        "iteration": 10,
+        "total_log_likelihood": -342797.5234375,
+        "mean_log_likelihood_per_token": -4.570877425962718
+      },
+      {
+        "iteration": 11,
+        "total_log_likelihood": -342066.177734375,
+        "mean_log_likelihood_per_token": -4.561125629825257
+      },
+      {
+        "iteration": 12,
+        "total_log_likelihood": -341570.669921875,
+        "mean_log_likelihood_per_token": -4.55451850661202
+      },
+      {
+        "iteration": 13,
+        "total_log_likelihood": -341151.697265625,
+        "mean_log_likelihood_per_token": -4.5489319065766844
+      },
+      {
+        "iteration": 14,
+        "total_log_likelihood": -340743.4921875,
+        "mean_log_likelihood_per_token": -4.543488881907035
+      },
+      {
+        "iteration": 15,
+        "total_log_likelihood": -340326.201171875,
+        "mean_log_likelihood_per_token": -4.537924704942597
+      },
+      {
+        "iteration": 16,
+        "total_log_likelihood": -340013.265625,
+        "mean_log_likelihood_per_token": -4.53375200844045
+      },
+      {
+        "iteration": 17,
+        "total_log_likelihood": -339706.66796875,
+        "mean_log_likelihood_per_token": -4.529663821653822
+      },
+      {
+        "iteration": 18,
+        "total_log_likelihood": -339326.59375,
+        "mean_log_likelihood_per_token": -4.524595895114406
+      },
+      {
+        "iteration": 19,
+        "total_log_likelihood": -339011.681640625,
+        "mean_log_likelihood_per_token": -4.520396843039962
+      },
+      {
+        "iteration": 20,
+        "total_log_likelihood": -338776.462890625,
+        "mean_log_likelihood_per_token": -4.517260425764374
+      },
+      {
+        "iteration": 21,
+        "total_log_likelihood": -338540.544921875,
+        "mean_log_likelihood_per_token": -4.514114685074871
+      },
+      {
+        "iteration": 22,
+        "total_log_likelihood": -338294.91015625,
+        "mean_log_likelihood_per_token": -4.51083938018361
+      },
+      {
+        "iteration": 23,
+        "total_log_likelihood": -338103.423828125,
+        "mean_log_likelihood_per_token": -4.508286092966625
+      },
+      {
+        "iteration": 24,
+        "total_log_likelihood": -337955.158203125,
+        "mean_log_likelihood_per_token": -4.506309112527668
+      }
+    ],
+    "bounds_valid_lower_le_upper": true
+  },
+  "correlations": {
+    "upper": {
+      "pearson": -0.010220171069966685,
+      "spearman": -0.017512789531490602,
+      "centered_pearson": -0.021521516189967862,
+      "mean_within_prefix_spearman": -0.026160230848065832,
+      "min_within_prefix_spearman": -0.22146197103587803,
+      "max_within_prefix_spearman": 0.20169279742319868,
+      "slope": -0.023975015798192705,
+      "intercept": 33.665195821835155,
+      "n": 1600,
+      "mean": 2.910445787643548,
+      "std": 1.8617185507718388
+    },
+    "lower": {
+      "pearson": -0.006814585192465729,
+      "spearman": -0.010132680145252758,
+      "centered_pearson": -0.017818779235656713,
+      "mean_within_prefix_spearman": -0.018164281274536776,
+      "min_within_prefix_spearman": -0.1938490952933935,
+      "max_within_prefix_spearman": 0.19725069071539883,
+      "slope": -0.01477259672997649,
+      "intercept": 31.976702234141044,
+      "n": 1600,
+      "mean": 2.910445787643548,
+      "std": 1.8617185507718388
+    },
+    "empirical": {
+      "pearson": -0.008595410764487953,
+      "spearman": -0.012125351714279262,
+      "centered_pearson": -0.019768300800496155,
+      "mean_within_prefix_spearman": -0.02043052369439348,
+      "min_within_prefix_spearman": -0.19630854171580103,
+      "max_within_prefix_spearman": 0.19587575292488932,
+      "slope": -0.01937381457316251,
+      "intercept": 32.8209494241042,
+      "n": 1600,
+      "mean": 2.910445787643548,
+      "std": 1.8617185507718388
+    }
+  },
+  "correlations_chain_entropy": {
+    "upper": {
+      "pearson": -0.0009964921593529838,
+      "spearman": -0.010564681050131067,
+      "centered_pearson": -0.012525755427439072,
+      "mean_within_prefix_spearman": -0.025564247514228484,
+      "min_within_prefix_spearman": -0.21017087609664345,
+      "max_within_prefix_spearman": 0.17890055943436842,
+      "slope": -0.002532935741057777,
+      "intercept": 33.60278550547673,
+      "n": 1600,
+      "mean": 2.908746266507078,
+      "std": 1.7181634521298752
+    },
+    "lower": {
+      "pearson": 0.002413477970373213,
+      "spearman": -0.003314680269940649,
+      "centered_pearson": -0.008828366148655654,
+      "mean_within_prefix_spearman": -0.018178429834103123,
+      "min_within_prefix_spearman": -0.20279253682942086,
+      "max_within_prefix_spearman": 0.17615068385334942,
+      "slope": 0.0056690502389256416,
+      "intercept": 31.91721756349861,
+      "n": 1600,
+      "mean": 2.908746266507078,
+      "std": 1.7181634521298752
+    },
+    "empirical": {
+      "pearson": 0.0006420387021604003,
+      "spearman": -0.005469527590656893,
+      "centered_pearson": -0.010763700592992614,
+      "mean_within_prefix_spearman": -0.020530408293040495,
+      "min_within_prefix_spearman": -0.20446943211742602,
+      "max_within_prefix_spearman": 0.175833390517078,
+      "slope": 0.0015680476666031882,
+      "intercept": 32.76000193429323,
+      "n": 1600,
+      "mean": 2.908746266507078,
+      "std": 1.7181634521298752
+    }
+  },
+  "hmm_entropy_summary": {
+    "upper_mean": 33.595417838096616,
+    "lower_mean": 31.93370739221573,
+    "empirical_mean": 32.76456298708916,
+    "mean_gap_upper_lower": 1.6617104458808898,
+    "llm_mc_mean": 2.910445787643548,
+    "llm_chain_mean": 2.908746266507078
+  },
+  "prefixes": [
+    {
+      "prefix_index": 0,
+      "row_index": 30,
+      "prefix_length": 90,
+      "llm_mc_entropy_mean": 2.82307767868042,
+      "llm_chain_entropy_mean": 2.998617172241211,
+      "hmm_upper_mean": 33.558929443359375,
+      "hmm_lower_mean": 31.873828887939453,
+      "hmm_gap_mean": 1.6850982904434204
+    },
+    {
+      "prefix_index": 1,
+      "row_index": 47,
+      "prefix_length": 101,
+      "llm_mc_entropy_mean": 2.7138571739196777,
+      "llm_chain_entropy_mean": 2.669340133666992,
+      "hmm_upper_mean": 33.610164642333984,
+      "hmm_lower_mean": 31.93478012084961,
+      "hmm_gap_mean": 1.675382137298584
+    },
+    {
+      "prefix_index": 2,
+      "row_index": 104,
+      "prefix_length": 99,
+      "llm_mc_entropy_mean": 2.77508544921875,
+      "llm_chain_entropy_mean": 2.8186986446380615,
+      "hmm_upper_mean": 33.5317268371582,
+      "hmm_lower_mean": 31.89559555053711,
+      "hmm_gap_mean": 1.6361289024353027
+    },
+    {
+      "prefix_index": 3,
+      "row_index": 180,
+      "prefix_length": 100,
+      "llm_mc_entropy_mean": 2.782127618789673,
+      "llm_chain_entropy_mean": 2.780470609664917,
+      "hmm_upper_mean": 33.338165283203125,
+      "hmm_lower_mean": 31.666494369506836,
+      "hmm_gap_mean": 1.6716666221618652
+    },
+    {
+      "prefix_index": 4,
+      "row_index": 215,
+      "prefix_length": 110,
+      "llm_mc_entropy_mean": 2.493955612182617,
+      "llm_chain_entropy_mean": 2.526735782623291,
+      "hmm_upper_mean": 33.34978103637695,
+      "hmm_lower_mean": 31.666593551635742,
+      "hmm_gap_mean": 1.683182954788208
+    },
+    {
+      "prefix_index": 5,
+      "row_index": 389,
+      "prefix_length": 128,
+      "llm_mc_entropy_mean": 3.587425470352173,
+      "llm_chain_entropy_mean": 3.481287956237793,
+      "hmm_upper_mean": 33.94508361816406,
+      "hmm_lower_mean": 32.284053802490234,
+      "hmm_gap_mean": 1.6610254049301147
+    },
+    {
+      "prefix_index": 6,
+      "row_index": 422,
+      "prefix_length": 127,
+      "llm_mc_entropy_mean": 2.840859889984131,
+      "llm_chain_entropy_mean": 3.008542060852051,
+      "hmm_upper_mean": 33.458961486816406,
+      "hmm_lower_mean": 31.811113357543945,
+      "hmm_gap_mean": 1.6478456258773804
+    },
+    {
+      "prefix_index": 7,
+      "row_index": 487,
+      "prefix_length": 105,
+      "llm_mc_entropy_mean": 2.721062421798706,
+      "llm_chain_entropy_mean": 2.640307664871216,
+      "hmm_upper_mean": 33.2646598815918,
+      "hmm_lower_mean": 31.63347625732422,
+      "hmm_gap_mean": 1.6311756372451782
+    },
+    {
+      "prefix_index": 8,
+      "row_index": 529,
+      "prefix_length": 95,
+      "llm_mc_entropy_mean": 3.1176259517669678,
+      "llm_chain_entropy_mean": 3.102158546447754,
+      "hmm_upper_mean": 33.619388580322266,
+      "hmm_lower_mean": 31.94039535522461,
+      "hmm_gap_mean": 1.6789904832839966
+    },
+    {
+      "prefix_index": 9,
+      "row_index": 535,
+      "prefix_length": 82,
+      "llm_mc_entropy_mean": 2.4598636627197266,
+      "llm_chain_entropy_mean": 2.4610118865966797,
+      "hmm_upper_mean": 33.94469451904297,
+      "hmm_lower_mean": 32.25906753540039,
+      "hmm_gap_mean": 1.6856287717819214
+    },
+    {
+      "prefix_index": 10,
+      "row_index": 590,
+      "prefix_length": 134,
+      "llm_mc_entropy_mean": 3.0968947410583496,
+      "llm_chain_entropy_mean": 3.0902907848358154,
+      "hmm_upper_mean": 33.99973678588867,
+      "hmm_lower_mean": 32.27675247192383,
+      "hmm_gap_mean": 1.7229809761047363
+    },
+    {
+      "prefix_index": 11,
+      "row_index": 607,
+      "prefix_length": 109,
+      "llm_mc_entropy_mean": 3.4711122512817383,
+      "llm_chain_entropy_mean": 3.673172950744629,
+      "hmm_upper_mean": 34.22663879394531,
+      "hmm_lower_mean": 32.50767517089844,
+      "hmm_gap_mean": 1.7189642190933228
+    },
+    {
+      "prefix_index": 12,
+      "row_index": 633,
+      "prefix_length": 91,
+      "llm_mc_entropy_mean": 3.1668155193328857,
+      "llm_chain_entropy_mean": 3.0681731700897217,
+      "hmm_upper_mean": 34.100982666015625,
+      "hmm_lower_mean": 32.391998291015625,
+      "hmm_gap_mean": 1.7089805603027344
+    },
+    {
+      "prefix_index": 13,
+      "row_index": 747,
+      "prefix_length": 109,
+      "llm_mc_entropy_mean": 3.27512264251709,
+      "llm_chain_entropy_mean": 3.0673563480377197,
+      "hmm_upper_mean": 33.33234786987305,
+      "hmm_lower_mean": 31.651905059814453,
+      "hmm_gap_mean": 1.6804420948028564
+    },
+    {
+      "prefix_index": 14,
+      "row_index": 776,
+      "prefix_length": 81,
+      "llm_mc_entropy_mean": 2.2714333534240723,
+      "llm_chain_entropy_mean": 2.2904160022735596,
+      "hmm_upper_mean": 33.0634880065918,
+      "hmm_lower_mean": 31.46832847595215,
+      "hmm_gap_mean": 1.5951523780822754
+    },
+    {
+      "prefix_index": 15,
+      "row_index": 827,
+      "prefix_length": 136,
+      "llm_mc_entropy_mean": 3.8021059036254883,
+      "llm_chain_entropy_mean": 3.6777257919311523,
+      "hmm_upper_mean": 33.829898834228516,
+      "hmm_lower_mean": 32.170528411865234,
+      "hmm_gap_mean": 1.6593677997589111
+    },
+    {
+      "prefix_index": 16,
+      "row_index": 836,
+      "prefix_length": 113,
+      "llm_mc_entropy_mean": 2.9449734687805176,
+      "llm_chain_entropy_mean": 2.9181954860687256,
+      "hmm_upper_mean": 33.437931060791016,
+      "hmm_lower_mean": 31.75482749938965,
+      "hmm_gap_mean": 1.6831064224243164
+    },
+    {
+      "prefix_index": 17,
+      "row_index": 888,
+      "prefix_length": 82,
+      "llm_mc_entropy_mean": 2.491654634475708,
+      "llm_chain_entropy_mean": 2.538022994995117,
+      "hmm_upper_mean": 33.53435134887695,
+      "hmm_lower_mean": 31.9302978515625,
+      "hmm_gap_mean": 1.6040489673614502
+    },
+    {
+      "prefix_index": 18,
+      "row_index": 902,
+      "prefix_length": 93,
+      "llm_mc_entropy_mean": 2.9124133586883545,
+      "llm_chain_entropy_mean": 2.7197210788726807,
+      "hmm_upper_mean": 33.348594665527344,
+      "hmm_lower_mean": 31.706226348876953,
+      "hmm_gap_mean": 1.642366886138916
+    },
+    {
+      "prefix_index": 19,
+      "row_index": 915,
+      "prefix_length": 100,
+      "llm_mc_entropy_mean": 2.916802406311035,
+      "llm_chain_entropy_mean": 2.875332832336426,
+      "hmm_upper_mean": 33.370819091796875,
+      "hmm_lower_mean": 31.774188995361328,
+      "hmm_gap_mean": 1.59662663936615
+    },
+    {
+      "prefix_index": 20,
+      "row_index": 925,
+      "prefix_length": 135,
+      "llm_mc_entropy_mean": 3.5112721920013428,
+      "llm_chain_entropy_mean": 3.4612677097320557,
+      "hmm_upper_mean": 33.84306335449219,
+      "hmm_lower_mean": 32.171287536621094,
+      "hmm_gap_mean": 1.6717725992202759
+    },
+    {
+      "prefix_index": 21,
+      "row_index": 979,
+      "prefix_length": 100,
+      "llm_mc_entropy_mean": 3.825061559677124,
+      "llm_chain_entropy_mean": 3.651167392730713,
+      "hmm_upper_mean": 33.7657585144043,
+      "hmm_lower_mean": 32.082881927490234,
+      "hmm_gap_mean": 1.6828722953796387
+    },
+    {
+      "prefix_index": 22,
+      "row_index": 1000,
+      "prefix_length": 132,
+      "llm_mc_entropy_mean": 2.5551226139068604,
+      "llm_chain_entropy_mean": 2.7306268215179443,
+      "hmm_upper_mean": 33.4778938293457,
+      "hmm_lower_mean": 31.830310821533203,
+      "hmm_gap_mean": 1.6475814580917358
+    },
+    {
+      "prefix_index": 23,
+      "row_index": 1081,
+      "prefix_length": 99,
+      "llm_mc_entropy_mean": 3.103926181793213,
+      "llm_chain_entropy_mean": 3.122887372970581,
+      "hmm_upper_mean": 33.440040588378906,
+      "hmm_lower_mean": 31.774362564086914,
+      "hmm_gap_mean": 1.6656701564788818
+    },
+    {
+      "prefix_index": 24,
+      "row_index": 1095,
+      "prefix_length": 97,
+      "llm_mc_entropy_mean": 2.959418535232544,
+      "llm_chain_entropy_mean": 3.0018606185913086,
+      "hmm_upper_mean": 34.10717010498047,
+      "hmm_lower_mean": 32.428497314453125,
+      "hmm_gap_mean": 1.6786723136901855
+    },
+    {
+      "prefix_index": 25,
+      "row_index": 1100,
+      "prefix_length": 91,
+      "llm_mc_entropy_mean": 2.1675562858581543,
+      "llm_chain_entropy_mean": 2.3303143978118896,
+      "hmm_upper_mean": 33.051509857177734,
+      "hmm_lower_mean": 31.451330184936523,
+      "hmm_gap_mean": 1.6001766920089722
+    },
+    {
+      "prefix_index": 26,
+      "row_index": 1135,
+      "prefix_length": 95,
+      "llm_mc_entropy_mean": 2.3544580936431885,
+      "llm_chain_entropy_mean": 2.3081257343292236,
+      "hmm_upper_mean": 33.19029235839844,
+      "hmm_lower_mean": 31.561464309692383,
+      "hmm_gap_mean": 1.62882399559021
+    },
+    {
+      "prefix_index": 27,
+      "row_index": 1155,
+      "prefix_length": 88,
+      "llm_mc_entropy_mean": 2.3149778842926025,
+      "llm_chain_entropy_mean": 2.3788280487060547,
+      "hmm_upper_mean": 33.004356384277344,
+      "hmm_lower_mean": 31.368722915649414,
+      "hmm_gap_mean": 1.6356295347213745
+    },
+    {
+      "prefix_index": 28,
+      "row_index": 1181,
+      "prefix_length": 90,
+      "llm_mc_entropy_mean": 3.2406201362609863,
+      "llm_chain_entropy_mean": 3.232653856277466,
+      "hmm_upper_mean": 33.482765197753906,
+      "hmm_lower_mean": 31.80664825439453,
+      "hmm_gap_mean": 1.6761130094528198
+    },
+    {
+      "prefix_index": 29,
+      "row_index": 1218,
+      "prefix_length": 154,
+      "llm_mc_entropy_mean": 3.1600120067596436,
+      "llm_chain_entropy_mean": 3.1108717918395996,
+      "hmm_upper_mean": 34.5103645324707,
+      "hmm_lower_mean": 32.7847785949707,
+      "hmm_gap_mean": 1.7255891561508179
+    },
+    {
+      "prefix_index": 30,
+      "row_index": 1232,
+      "prefix_length": 98,
+      "llm_mc_entropy_mean": 2.5769906044006348,
+      "llm_chain_entropy_mean": 2.611487627029419,
+      "hmm_upper_mean": 33.96779251098633,
+      "hmm_lower_mean": 32.323421478271484,
+      "hmm_gap_mean": 1.6443679332733154
+    },
+    {
+      "prefix_index": 31,
+      "row_index": 1236,
+      "prefix_length": 117,
+      "llm_mc_entropy_mean": 2.7005796432495117,
+      "llm_chain_entropy_mean": 2.7342112064361572,
+      "hmm_upper_mean": 33.346092224121094,
+      "hmm_lower_mean": 31.6967830657959,
+      "hmm_gap_mean": 1.6493045091629028
+    }
+  ],
+  "timings": {
+    "corpus_seconds": 366.05927360699934,
+    "hmm_seconds": 154.06560576599986,
+    "total_seconds": 547.235995133
+  }
+}

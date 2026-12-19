@@ -1,0 +1,32 @@
+{
+  "task": "theory_bounds",
+  "paper_claim": "Exact latent augmentation recovers H(Z) and H(X|Z); H(Z|X) <= local selection entropy gives valid lower and upper bounds on PC/HMM entropy.",
+  "small_hmm_checks": {
+    "num_cases": 24,
+    "max_abs_latent_entropy_error": 8.881784197001252e-16,
+    "max_abs_conditional_entropy_error": 8.881784197001252e-16,
+    "max_abs_local_entropy_error": 1.3322676295501878e-15,
+    "max_abs_upper_bound_error": 1.7763568394002505e-15,
+    "max_abs_lower_bound_error": 1.7763568394002505e-15,
+    "max_lower_bound_violation": 0.0,
+    "max_upper_bound_violation": 0.0,
+    "min_bound_gap": 0.6608313485343551,
+    "max_bound_gap": 2.68036310159556,
+    "max_one_step_lower_error": 0.0,
+    "min_one_step_gap": 0.21420685935767148,
+    "max_one_step_gap": 0.7149646670498206,
+    "all_bounds_valid": true,
+    "all_formula_matches": true
+  },
+  "scalability": {
+    "device": "cuda",
+    "states": 16,
+    "vocabulary": 152064,
+    "horizon": 8,
+    "batch": 16,
+    "top_k": 50,
+    "median_upper_ms": 0.6399109988706186,
+    "median_lower_ms": 3.7719960000686115,
+    "bounds_order_valid": true
+  }
+}
